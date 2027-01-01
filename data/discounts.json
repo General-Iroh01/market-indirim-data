@@ -1631,23 +1631,6 @@
       "scrapedAt": "2026-07-21T20:22:54.974Z"
     },
     {
-      "id": "migros__master-farm-yerli-ceviz-ici-150-g__08079757",
-      "brand": "migros",
-      "title": "Master Farm Yerli Ceviz İçi 150 G",
-      "discountPercent": 12,
-      "price": 149.9,
-      "originalPrice": 169.95,
-      "priceText": "149,90 TL (eski: 169,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/08079757/08079757_1-3f070e-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/master-farm-yerli-ceviz-ici-150-g-p-7b498d",
-      "category": "Ceviz İçi",
-      "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
-    },
-    {
       "id": "migros__maylo-puf-mendil-3-x-150-li__31031770",
       "brand": "migros",
       "title": "Maylo Puf Mendil 3 x 150'li",
@@ -1662,7 +1645,7 @@
       "sourceUrl": "https://www.migros.com.tr/maylo-puf-mendil-3-x-150li-p-1d981da",
       "category": "Kağıt Mendil",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__cipso-tube-orijinal-sade-cips-160-g__05080395",
@@ -1679,7 +1662,7 @@
       "sourceUrl": "https://www.migros.com.tr/cipso-tube-orijinal-sade-cips-160-g-p-4d854b",
       "category": "Patates Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__solo-ultra-organik-bambu-pamuk-ozlu-tuvalet-kagidi-32-li__31015373",
@@ -1696,7 +1679,7 @@
       "sourceUrl": "https://www.migros.com.tr/solo-ultra-organik-bambu-pamuk-ozlu-tuvalet-kagidi-32li-p-1d941cd",
       "category": "Tuvalet Kağıdı",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:39.134Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__solo-ultra-organik-bambu-ozlu-havlu-12-li__31020492",
@@ -1713,7 +1696,7 @@
       "sourceUrl": "https://www.migros.com.tr/solo-ultra-organik-bambu-ozlu-havlu-12li-p-1d955cc",
       "category": "Rulo Havlu Peçete",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:39.134Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__uno-buyuk-tost-ekmegi-550-g__05051108",
@@ -1730,7 +1713,7 @@
       "sourceUrl": "https://www.migros.com.tr/uno-buyuk-tost-ekmegi-550-g-p-4d12e4",
       "category": "Tost Ekmeği",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__coca-cola-zero-sugar-pet-1-5-l__08010904",
@@ -1747,7 +1730,7 @@
       "sourceUrl": "https://www.migros.com.tr/coca-cola-zero-sugar-pet-15-l-p-7a3c98",
       "category": "Kola",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.135Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__coca-cola-1-5-l__08010903",
@@ -1764,7 +1747,7 @@
       "sourceUrl": "https://www.migros.com.tr/coca-cola-15-l-p-7a3c97",
       "category": "Kola",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.134Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__doritos-nacho-mega-boy-218-g__05089515",
@@ -1781,7 +1764,7 @@
       "sourceUrl": "https://www.migros.com.tr/doritos-nacho-mega-boy-218-g-p-4da8eb",
       "category": "Mısır Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__ruffles-originals-patates-cipsi-mega-boy-193-g__05087053",
@@ -1798,7 +1781,7 @@
       "sourceUrl": "https://www.migros.com.tr/ruffles-originals-patates-cipsi-mega-boy-193-g-p-4d9f4d",
       "category": "Patates Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__mayi-iyotlu-ince-ogutulmus-dogal-kaynak-tuzu-600-g__06023592",
@@ -1815,7 +1798,7 @@
       "sourceUrl": "https://www.migros.com.tr/mayi-iyotlu-ince-ogutulmus-dogal-kaynak-tuzu-600-g-p-5be9a8",
       "category": "Tuz",
       "categoryGroup": "elektronik",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__sutas-suzme-yogurt-750-g__12500386",
@@ -1832,7 +1815,7 @@
       "sourceUrl": "https://www.migros.com.tr/sutas-suzme-yogurt-750-g-p-bebda2",
       "category": "Süzme, Çeşnili Yoğurt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.134Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__icim-labne-peynir-400-g__10302018",
@@ -1849,7 +1832,7 @@
       "sourceUrl": "https://www.migros.com.tr/icim-labne-peynir-400-g-p-9d3242",
       "category": "Krem Peynir",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.135Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__erikli-su-5-l__08062203",
@@ -1866,7 +1849,7 @@
       "sourceUrl": "https://www.migros.com.tr/erikli-su-5-l-p-7b04fb",
       "category": "Su",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.623Z"
     },
     {
       "id": "migros__uno-premium-cok-tahilli-ve-siyez-bugdayli-400-g__05051041",
@@ -1883,7 +1866,7 @@
       "sourceUrl": "https://www.migros.com.tr/uno-premium-cok-tahilli-ve-siyez-bugdayli-400-g-p-4d12a1",
       "category": "Çeşit Ekmekler",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__doritos-taco-mega-boy-218-g__05081206",
@@ -1900,7 +1883,7 @@
       "sourceUrl": "https://www.migros.com.tr/doritos-taco-mega-boy-218-g-p-4d8876",
       "category": "Mısır Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__saka-dogal-maden-suyu-6-x-200-ml__08040057",
@@ -1917,7 +1900,7 @@
       "sourceUrl": "https://www.migros.com.tr/saka-dogal-maden-suyu-6-x-200-ml-p-7aae79",
       "category": "Maden Suyu",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__tahsildaroglu-taze-tam-yagli-dil-peyniri-200-g__10100027",
@@ -1934,7 +1917,7 @@
       "sourceUrl": "https://www.migros.com.tr/tahsildaroglu-taze-tam-yagli-dil-peyniri-200-g-p-9a1d3b",
       "category": "Yerli Yöresel Peynir",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__soke-un-5-kg__05010405",
@@ -1951,7 +1934,7 @@
       "sourceUrl": "https://www.migros.com.tr/soke-un-5-kg-p-4c73e5",
       "category": "Sade Un",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.135Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__barilla-fusilli-burgu-makarna-500-g__05030340",
@@ -1968,7 +1951,7 @@
       "sourceUrl": "https://www.migros.com.tr/barilla-fusilli-burgu-makarna-500-g-p-4cc1c4",
       "category": "Makarna",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__eker-bidon-yogurt-2-kg__12509882",
@@ -1985,7 +1968,7 @@
       "sourceUrl": "https://www.migros.com.tr/eker-bidon-yogurt-2-kg-p-bee2ba",
       "category": "Sade Yoğurt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__eker-suzme-yogurt-900-g__12509940",
@@ -2002,7 +1985,7 @@
       "sourceUrl": "https://www.migros.com.tr/eker-suzme-yogurt-900-g-p-bee2f4",
       "category": "Süzme, Çeşnili Yoğurt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__komili-lezzetlik-yumusak-naturel-sizma-zeytinyagi-2-l__04133450",
@@ -2019,7 +2002,7 @@
       "sourceUrl": "https://www.migros.com.tr/komili-lezzetlik-yumusak-naturel-sizma-zeytinyagi-2-l-p-3f124a",
       "category": "Sızma Zeytinyağı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__superfresh-parmak-patates-1-kg__17011040",
@@ -2036,7 +2019,7 @@
       "sourceUrl": "https://www.migros.com.tr/superfresh-parmak-patates-1-kg-p-1039160",
       "category": "Dondurulmuş Patates",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__sleepy-multidry-kumas-dokulu-el-yuz-havlusu-80-li__31020536",
@@ -2053,7 +2036,7 @@
       "sourceUrl": "https://www.migros.com.tr/sleepy-multidry-kumas-dokulu-el-yuz-havlusu-80li-p-1d955f8",
       "category": "El, Yüz Havlusu",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__fanta-portakal-aromali-pet-1-5-l__08022050",
@@ -2070,7 +2053,7 @@
       "sourceUrl": "https://www.migros.com.tr/fanta-portakal-aromali-pet-15-l-p-7a6822",
       "category": "Gazoz",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__yayla-kirmizi-mercimek-1-kg__01061910",
@@ -2087,7 +2070,7 @@
       "sourceUrl": "https://www.migros.com.tr/yayla-kirmizi-mercimek-1-kg-p-103416",
       "category": "Kırmızı Mercimek",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__gourmet-gold-kiyilmis-ton-balikli-yas-kedi-mamasi-konserve-85-g__41025299",
@@ -2104,24 +2087,7 @@
       "sourceUrl": "https://www.migros.com.tr/gourmet-gold-kiyilmis-ton-balikli-yas-kedi-mamasi-konserve-85-g-p-271ff13",
       "category": "Yaş Kedi Maması",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
-    },
-    {
-      "id": "migros__barilla-linguine-yassi-spagetti-makarna-no-13-500-g__05030349",
-      "brand": "migros",
-      "title": "Barilla Linguine (Yassı) Spagetti Makarna No.13 500 G",
-      "discountPercent": 25,
-      "price": 54.71,
-      "originalPrice": 72.95,
-      "priceText": "54,71 TL (eski: 72,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05030349/5030349_1-1b3461-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/barilla-linguine-yassi-spagetti-makarna-no13-500-g-p-4cc1cd",
-      "category": "Makarna",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__kristal-erken-hasat-naturel-sizma-zeytinyagi-5-l__04130308",
@@ -2138,7 +2104,7 @@
       "sourceUrl": "https://www.migros.com.tr/kristal-erken-hasat-naturel-sizma-zeytinyagi-5-l-p-3f0604",
       "category": "Sızma Zeytinyağı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.135Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__tat-garnitur-550-g__09035510",
@@ -2155,7 +2121,7 @@
       "sourceUrl": "https://www.migros.com.tr/tat-garnitur-550-g-p-89def6",
       "category": "Garnitür",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__barilla-spagetti-spaghetti-makarna-no-5-500-g__05030344",
@@ -2172,7 +2138,7 @@
       "sourceUrl": "https://www.migros.com.tr/barilla-spagetti-spaghetti-makarna-no5-500-g-p-4cc1c8",
       "category": "Makarna",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__eti-burcak-sutlu-cikolatali-biskuvi-114-g__07019931",
@@ -2189,7 +2155,7 @@
       "sourceUrl": "https://www.migros.com.tr/eti-burcak-sutlu-cikolatali-biskuvi-114-g-p-6b1d9b",
       "category": "Tahıllı Bisküvi",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__reis-gonen-baldo-2-5-kg__01010101",
@@ -2206,7 +2172,7 @@
       "sourceUrl": "https://www.migros.com.tr/reis-gonen-baldo-25-kg-p-f69b5",
       "category": "Baldo Pirinç",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__felix-karisik-cesit-yas-kedi-mamasi-10-x-85-g__41021149",
@@ -2223,7 +2189,7 @@
       "sourceUrl": "https://www.migros.com.tr/felix-karisik-cesit-yas-kedi-mamasi-10-x-85-g-p-271eedd",
       "category": "Yaş Kedi Maması",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__tat-kozlenmis-patlican-520-g__09033765",
@@ -2240,7 +2206,7 @@
       "sourceUrl": "https://www.migros.com.tr/tat-kozlenmis-patlican-520-g-p-89d825",
       "category": "Közlenmiş",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.623Z"
     },
     {
       "id": "migros__reis-patlatmalik-misir-500-g__46023144",
@@ -2257,7 +2223,7 @@
       "sourceUrl": "https://www.migros.com.tr/reis-patlatmalik-misir-500-g-p-2be41e8",
       "category": "Cin Mısır",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__tahsildaroglu-taze-tam-yagli-cecil-peyniri-180-g__10100029",
@@ -2274,7 +2240,7 @@
       "sourceUrl": "https://www.migros.com.tr/tahsildaroglu-taze-tam-yagli-cecil-peyniri-180-g-p-9a1d3d",
       "category": "Yerli Yöresel Peynir",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.519Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__bagdat-kus-uzumu-40-g__06011231",
@@ -2291,7 +2257,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-kus-uzumu-40-g-p-5bb95f",
       "category": "Kuş Üzümü",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.135Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__lay-s-ruffles-doritos-3-lu-super-385-g__05080341",
@@ -2308,7 +2274,7 @@
       "sourceUrl": "https://www.migros.com.tr/lays-ruffles-doritos-3lu-super-385-g-p-4d8515",
       "category": "Patates Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.219Z"
     },
     {
       "id": "migros__calve-cam-mayonez-500-g__16300210",
@@ -2325,7 +2291,7 @@
       "sourceUrl": "https://www.migros.com.tr/calve-cam-mayonez-500-g-p-f8b8b2",
       "category": "Mayonez",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.623Z"
     },
     {
       "id": "migros__heinz-ketcap-570-g__16290021",
@@ -2342,7 +2308,7 @@
       "sourceUrl": "https://www.migros.com.tr/heinz-ketcap-570-g-p-f890e5",
       "category": "Ketçap",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__cipso-deniz-tuzlu-kibrit-patates-35-g__05080328",
@@ -2359,7 +2325,7 @@
       "sourceUrl": "https://www.migros.com.tr/cipso-deniz-tuzlu-kibrit-patates-35-g-p-4d8508",
       "category": "Patates Cipsi",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__basyazici-efsane-fermente-kangal-sucuk-300-g__14205160",
@@ -2376,7 +2342,7 @@
       "sourceUrl": "https://www.migros.com.tr/basyazici-efsane-fermente-kangal-sucuk-300-g-p-d8c0e8",
       "category": "Dana Sucuk",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__ulker-cikolatali-gofret-4-lu-paket-144-g__07160381",
@@ -2393,7 +2359,7 @@
       "sourceUrl": "https://www.migros.com.tr/ulker-cikolatali-gofret-4lu-paket-144-g-p-6d423d",
       "category": "Çikolatalı Gofret",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__tukas-domates-salcasi-700-g__09010279",
@@ -2410,7 +2376,7 @@
       "sourceUrl": "https://www.migros.com.tr/tukas-domates-salcasi-700-g-p-897c67",
       "category": "Domates Salçası",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__lay-s-klasik-mega-boy-193-g__05082036",
@@ -2427,7 +2393,7 @@
       "sourceUrl": "https://www.migros.com.tr/lays-klasik-mega-boy-193-g-p-4d8bb4",
       "category": "Patates Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.519Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__camlica-gazoz-1-5-l__08035400",
@@ -2444,7 +2410,7 @@
       "sourceUrl": "https://www.migros.com.tr/camlica-gazoz-15-l-p-7a9c48",
       "category": "Gazoz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__danone-dogal-sut-6x180-ml__11014140",
@@ -2461,7 +2427,7 @@
       "sourceUrl": "https://www.migros.com.tr/danone-dogal-sut-6x180-ml-p-a80ffc",
       "category": "Uzun Ömürlü Süt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__bagdat-kimyon-75-g__06011207",
@@ -2478,7 +2444,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-kimyon-75-g-p-5bb947",
       "category": "Kimyon",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__bagdat-karabiber-ogutulmus-65-g__06016487",
@@ -2495,7 +2461,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-karabiber-ogutulmus-65-g-p-5bcde7",
       "category": "Karabiber",
       "categoryGroup": "elektronik",
-      "scrapedAt": "2026-12-31T23:20:39.519Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__eti-karam-70-kakaolu-bitter-cikolata-60-g__07036372",
@@ -2512,7 +2478,7 @@
       "sourceUrl": "https://www.migros.com.tr/eti-karam-70-kakaolu-bitter-cikolata-60-g-p-6b5dd4",
       "category": "Bitter Çikolata",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__sultan-dumbbell-su-1-5-l__08044606",
@@ -2529,24 +2495,7 @@
       "sourceUrl": "https://www.migros.com.tr/sultan-dumbbell-su-15-l-p-7ac03e",
       "category": "Su",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.519Z"
-    },
-    {
-      "id": "migros__bagdat-zerdecal-toz-70-g__06010067",
-      "brand": "migros",
-      "title": "Bağdat Zerdeçal Toz 70 G",
-      "discountPercent": 25,
-      "price": 59.96,
-      "originalPrice": 79.95,
-      "priceText": "59,96 TL (eski: 79,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/06010067/06010067-98d4a7-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/bagdat-zerdecal-toz-70-g-p-5bb4d3",
-      "category": "Diğer Baharat",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.895Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__bagdat-dolmalik-fistik-23-g__06011230",
@@ -2563,7 +2512,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-dolmalik-fistik-23-g-p-5bb95e",
       "category": "Dolmalık Çam Fıstık",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__palmolive-beauty-kan-portakali-karpuz-nane-dus-jeli-500-ml__34374167",
@@ -2580,7 +2529,7 @@
       "sourceUrl": "https://www.migros.com.tr/palmolive-beauty-kan-portakali-karpuz-nane-dus-jeli-500-ml-p-20c8217",
       "category": "Duş Jeli",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__fairy-sivi-bulasik-deterjani-limon-1350-ml__30610382",
@@ -2597,7 +2546,7 @@
       "sourceUrl": "https://www.migros.com.tr/fairy-sivi-bulasik-deterjani-limon-1350-ml-p-1d313ce",
       "category": "Sıvı Bulaşık Deterjanı",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__master-nut-kavrulmus-tuzlu-kaju-fistigi-140gr__08079756",
@@ -2614,7 +2563,7 @@
       "sourceUrl": "https://www.migros.com.tr/master-nut-kavrulmus-tuzlu-kaju-fistigi-140gr-p-7b498c",
       "category": "Kaju",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__cerezza-kokteyl-karisik-misir-cerezi-super-boy-117-g__05088288",
@@ -2631,7 +2580,7 @@
       "sourceUrl": "https://www.migros.com.tr/cerezza-kokteyl-karisik-misir-cerezi-super-boy-117-g-p-4da420",
       "category": "Mısır Çerezi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__palmolive-beauty-serum-aloe-vera-ozu-dus-jeli-500-ml__34374166",
@@ -2648,24 +2597,7 @@
       "sourceUrl": "https://www.migros.com.tr/palmolive-beauty-serum-aloe-vera-ozu-dus-jeli-500-ml-p-20c8216",
       "category": "Duş Jeli",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
-    },
-    {
-      "id": "migros__lipton-earl-grey-demlik-poset-cay-100-lu-320-g__03113406",
-      "brand": "migros",
-      "title": "Lipton Earl Grey Demlik Poşet Çay 100'lü 320 G",
-      "discountPercent": 30,
-      "price": 272.97,
-      "originalPrice": 389.95,
-      "priceText": "272,97 TL (eski: 389,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/03113406/3113406_1-e1d0da-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/lipton-earl-grey-demlik-poset-cay-100lu-320-g-p-2f81be",
-      "category": "Demlik Poşet Çay",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__coca-cola-gazli-karma-koli-4-x-1-l__08010003",
@@ -2682,7 +2614,7 @@
       "sourceUrl": "https://www.migros.com.tr/coca-cola-gazli-karma-koli-4-x-1-l-p-7a3913",
       "category": "Kola",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__doganay-salgam-suyu-acili-1-l__08078920",
@@ -2699,7 +2631,7 @@
       "sourceUrl": "https://www.migros.com.tr/doganay-salgam-suyu-acili-1-l-p-7b4648",
       "category": "Şalgam Suyu",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__bagdat-tarcin-45-g__06011212",
@@ -2716,7 +2648,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-tarcin-45-g-p-5bb94c",
       "category": "Tarçın",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__torku-tam-yagli-taze-kasar-peyniri-600-g__10101938",
@@ -2733,7 +2665,7 @@
       "sourceUrl": "https://www.migros.com.tr/torku-tam-yagli-taze-kasar-peyniri-600-g-p-9a24b2",
       "category": "Taze Kaşar",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.333Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__coca-cola-zero-sugar-pet-2-5-l__08011605",
@@ -2750,7 +2682,7 @@
       "sourceUrl": "https://www.migros.com.tr/coca-cola-zero-sugar-pet-25-l-p-7a3f55",
       "category": "Kola",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
     },
     {
       "id": "migros__tamek-100-portakal-suyu-1-l__08059119",
@@ -2767,7 +2699,7 @@
       "sourceUrl": "https://www.migros.com.tr/tamek-100-portakal-suyu-1-l-p-7af8ef",
       "category": "Meyve Suyu",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__erikli-su-avantajli-paket-6-x-1-5-l__08062216",
@@ -2784,7 +2716,7 @@
       "sourceUrl": "https://www.migros.com.tr/erikli-su-avantajli-paket-6-x-15-l-p-7b0508",
       "category": "Su",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.135Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__kuhne-kozlenmis-biber-530-g__09030095",
@@ -2801,7 +2733,7 @@
       "sourceUrl": "https://www.migros.com.tr/kuhne-kozlenmis-biber-530-g-p-89c9cf",
       "category": "Közlenmiş",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__doganay-salgam-suyu-sade-1-l__08078930",
@@ -2818,7 +2750,7 @@
       "sourceUrl": "https://www.migros.com.tr/doganay-salgam-suyu-sade-1-l-p-7b4652",
       "category": "Şalgam Suyu",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__icim-0-5-yagli-yuksek-proteinli-uht-icme-sutu-1-l__11010250",
@@ -2835,7 +2767,7 @@
       "sourceUrl": "https://www.migros.com.tr/icim-05-yagli-yuksek-proteinli-uht-icme-sutu-1-l-p-a800ca",
       "category": "Uzun Ömürlü Süt",
       "categoryGroup": "elektronik",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__dana-antrikot-ciftlik-kg__25010011",
@@ -2852,7 +2784,7 @@
       "sourceUrl": "https://www.migros.com.tr/dana-antrikot-ciftlik-kg-p-17d9f5b",
       "category": "Dana Eti",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:39.519Z"
+      "scrapedAt": "2027-01-01T06:13:27.409Z"
     },
     {
       "id": "migros__bagdat-tatli-biber-75-g__06011206",
@@ -2869,7 +2801,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-tatli-biber-75-g-p-5bb946",
       "category": "Tatlı Toz Biber",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
     },
     {
       "id": "migros__fuse-tea-mango-ananas-aromali-soguk-cay-pet-1-5-l__08113111",
@@ -2886,24 +2818,7 @@
       "sourceUrl": "https://www.migros.com.tr/fuse-tea-mango-ananas-aromali-soguk-cay-pet-15-l-p-7bcbd7",
       "category": "Soğuk Çay",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
-    },
-    {
-      "id": "migros__zuber-seftali-aromali-cayli-icecek-250-ml__08050471",
-      "brand": "migros",
-      "title": "Züber Şeftali Aromalı Çaylı İçecek 250 Ml",
-      "discountPercent": 33,
-      "price": 49.9,
-      "originalPrice": 74.95,
-      "priceText": "49,90 TL (eski: 74,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/08050471/8050471_1-64e26d-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/zuber-seftali-aromali-cayli-icecek-250-ml-p-7ad727",
-      "category": "Soğuk Çay",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__fuse-tea-seftali-aromali-soguk-cay-pet-1-5-l__08059506",
@@ -2920,7 +2835,7 @@
       "sourceUrl": "https://www.migros.com.tr/fuse-tea-seftali-aromali-soguk-cay-pet-15-l-p-7afa72",
       "category": "Soğuk Çay",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__terem-paket-250-g__12010231",
@@ -2937,24 +2852,7 @@
       "sourceUrl": "https://www.migros.com.tr/terem-paket-250-g-p-b742f7",
       "category": "Paket Margarin",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
-    },
-    {
-      "id": "migros__kuhne-kozlenmis-patlican-520-g__09030120",
-      "brand": "migros",
-      "title": "Kühne Közlenmiş Patlıcan 520 G",
-      "discountPercent": 40,
-      "price": 89.97,
-      "originalPrice": 149.95,
-      "priceText": "89,97 TL (eski: 149,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/09030120/9030120_1-a50a79-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/kuhne-kozlenmis-patlican-520-g-p-89c9e8",
-      "category": "Közlenmiş",
-      "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__danone-disney-kakaolu-sut-9-x-180-ml__11014116",
@@ -2971,7 +2869,7 @@
       "sourceUrl": "https://www.migros.com.tr/danone-disney-kakaolu-sut-9-x-180-ml-p-a80fe4",
       "category": "Uzun Ömürlü Süt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
     },
     {
       "id": "migros__cerezza-sinema-peynir-sogan-aromali-misir-cerezi-super-boy-117-g__05081716",
@@ -2988,7 +2886,7 @@
       "sourceUrl": "https://www.migros.com.tr/cerezza-sinema-peynir-sogan-aromali-misir-cerezi-super-boy-117-g-p-4d8a74",
       "category": "Mısır Çerezi",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__omo-sik-yikananlar-5-kg__30120384",
@@ -3005,7 +2903,7 @@
       "sourceUrl": "https://www.migros.com.tr/omo-sik-yikananlar-5-kg-p-1cb99c0",
       "category": "Toz Deterjan",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:39.895Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__master-farm-cig-ic-badem-160-g__08079832",
@@ -3022,7 +2920,7 @@
       "sourceUrl": "https://www.migros.com.tr/master-farm-cig-ic-badem-160-g-p-7b49d8",
       "category": "Badem Çiğ",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__sutas-geleneksel-tereyagi-250-g__12010211",
@@ -3039,7 +2937,7 @@
       "sourceUrl": "https://www.migros.com.tr/sutas-geleneksel-tereyagi-250-g-p-b742e3",
       "category": "Tereyağı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__yorsan-susurluk-kaymakli-tava-yogurt-1-kg__12501224",
@@ -3056,7 +2954,7 @@
       "sourceUrl": "https://www.migros.com.tr/yorsan-susurluk-kaymakli-tava-yogurt-1-kg-p-bec0e8",
       "category": "Kaymaklı Yoğurt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__torku-laktozsuz-sut-1-l__11010267",
@@ -3073,7 +2971,7 @@
       "sourceUrl": "https://www.migros.com.tr/torku-laktozsuz-sut-1-l-p-a800db",
       "category": "Uzun Ömürlü Süt",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__coca-cola-zero-sugar-cam-sise-6x250-ml__08011854",
@@ -3090,7 +2988,7 @@
       "sourceUrl": "https://www.migros.com.tr/coca-cola-zero-sugar-cam-sise-6x250-ml-p-7a404e",
       "category": "Kola",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__avoya-sert-icim-sade-maden-suyu-6-x-200-ml__08044644",
@@ -3107,7 +3005,7 @@
       "sourceUrl": "https://www.migros.com.tr/avoya-sert-icim-sade-maden-suyu-6-x-200-ml-p-7ac064",
       "category": "Maden Suyu",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__cerezza-tv-sut-misiri-aromali-misir-cerezi-super-boy-117-g__05081717",
@@ -3124,7 +3022,7 @@
       "sourceUrl": "https://www.migros.com.tr/cerezza-tv-sut-misiri-aromali-misir-cerezi-super-boy-117-g-p-4d8a75",
       "category": "Mısır Çerezi",
       "categoryGroup": "elektronik",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
     },
     {
       "id": "migros__lay-s-firindan-hasat-peynirli-kirmizi-biberli-kraker-70-g__07012497",
@@ -3141,7 +3039,7 @@
       "sourceUrl": "https://www.migros.com.tr/lays-firindan-hasat-peynirli-kirmizi-biberli-kraker-70-g-p-6b0091",
       "category": "Kraker",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__dr-oetker-pudra-sekeri-kilitli-ambalaj-150-g__03331217",
@@ -3158,7 +3056,7 @@
       "sourceUrl": "https://www.migros.com.tr/droetker-pudra-sekeri-kilitli-ambalaj-150-g-p-32d491",
       "category": "Pudra Şekeri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__pril-limon-kokulu-sivi-bulasik-deterjani-653-ml__30610416",
@@ -3175,7 +3073,7 @@
       "sourceUrl": "https://www.migros.com.tr/pril-limon-kokulu-sivi-bulasik-deterjani-653-ml-p-1d313f0",
       "category": "Sıvı Bulaşık Deterjanı",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__lay-s-firindan-hasat-yogurt-meyve-yesillik-kraker-70-g__07012496",
@@ -3192,7 +3090,7 @@
       "sourceUrl": "https://www.migros.com.tr/lays-firindan-hasat-yogurt-meyve-yesillik-kraker-70-g-p-6b0090",
       "category": "Kraker",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.895Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__bagdat-karanfil-15-g__06011220",
@@ -3209,7 +3107,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-karanfil-15-g-p-5bb954",
       "category": "Diğer Baharat",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
     },
     {
       "id": "migros__eti-sutlu-cikolata-60-g__07031396",
@@ -3226,24 +3124,7 @@
       "sourceUrl": "https://www.migros.com.tr/eti-sutlu-cikolata-60-g-p-6b4a64",
       "category": "Sütlü Çikolata",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
-    },
-    {
-      "id": "migros__cumhuriyet-parmak-sucuk-kg__14206002",
-      "brand": "migros",
-      "title": "Cumhuriyet Parmak Sucuk Kg",
-      "discountPercent": 13,
-      "price": 1950,
-      "originalPrice": 2250,
-      "priceText": "1950,00 TL (eski: 2250,00 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/14206002/14206002-b0ef60-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/cumhuriyet-parmak-sucuk-kg-p-d8c432",
-      "category": "Dana Sucuk",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
     },
     {
       "id": "migros__tamek-bezelye-670-g-cam__09035495",
@@ -3260,24 +3141,7 @@
       "sourceUrl": "https://www.migros.com.tr/tamek-bezelye-670-g-cam-p-89dee7",
       "category": "Konserve Bezelye",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
-    },
-    {
-      "id": "migros__fora-izgara-zeytin-230-g__16020036",
-      "brand": "migros",
-      "title": "Fora Izgara Zeytin 230 G",
-      "discountPercent": 35,
-      "price": 99,
-      "originalPrice": 152.5,
-      "priceText": "99,00 TL (eski: 152,50 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/16020036/16020036-e26a52-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/fora-izgara-zeytin-230-g-p-f47244",
-      "category": "Özel Yeşil Zeytin",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.210Z"
     },
     {
       "id": "migros__coca-cola-cam-sise-6x250-ml__08011751",
@@ -3294,7 +3158,7 @@
       "sourceUrl": "https://www.migros.com.tr/coca-cola-cam-sise-6x250-ml-p-7a3fe7",
       "category": "Kola",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:39.520Z"
+      "scrapedAt": "2027-01-01T06:13:27.624Z"
     },
     {
       "id": "migros__uzman-kasap-soslu-tandirlik-kuzu-eti-kg__24020029",
@@ -3311,7 +3175,7 @@
       "sourceUrl": "https://www.migros.com.tr/uzman-kasap-soslu-tandirlik-kuzu-eti-kg-p-16e843d",
       "category": "Kuzu Eti",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.894Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__nescaf-classic-ekonomik-paket-100-g__03221309",
@@ -3328,7 +3192,7 @@
       "sourceUrl": "https://www.migros.com.tr/nescaf-classic-ekonomik-paket-100-g-p-31273d",
       "category": "Hazır Kahve",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.210Z"
     },
     {
       "id": "migros__president-tuzsuz-tereyagi-200-g__12010147",
@@ -3345,7 +3209,7 @@
       "sourceUrl": "https://www.migros.com.tr/president-tuzsuz-tereyagi-200-g-p-b742a3",
       "category": "Tereyağı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__tuzlu-yer-fistigi-jumbo-300-g__27270016",
@@ -3362,7 +3226,7 @@
       "sourceUrl": "https://www.migros.com.tr/tuzlu-yer-fistigi-jumbo-300-g-p-1a01b80",
       "category": "Fıstık",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__aly-tortilla-lavas-25-cm-6-li-390-g__05056238",
@@ -3379,7 +3243,7 @@
       "sourceUrl": "https://www.migros.com.tr/aly-tortilla-lavas-25-cm-6li-390-g-p-4d26ee",
       "category": "Lavaş",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:39.710Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__felix-avantajli-somonlu-ton-balikli-yas-mama-4-x-85-g__41991918",
@@ -3396,24 +3260,7 @@
       "sourceUrl": "https://www.migros.com.tr/felix-avantajli-somonlu-ton-balikli-yas-mama-4-x-85-g-p-280beee",
       "category": "Yaş Kedi Maması",
       "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
-    },
-    {
-      "id": "migros__barilla-penne-rigate-kalem-makarna-500-g__05030342",
-      "brand": "migros",
-      "title": "Barilla Penne Rigate (Kalem) Makarna 500 G",
-      "discountPercent": 25,
-      "price": 54.71,
-      "originalPrice": 72.95,
-      "priceText": "54,71 TL (eski: 72,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05030342/5030342_1-cc901a-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/barilla-penne-rigate-kalem-makarna-500-g-p-4cc1c6",
-      "category": "Makarna",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__eker-tombul-ayran-6-x-195-ml__11554141",
@@ -3430,7 +3277,7 @@
       "sourceUrl": "https://www.migros.com.tr/eker-tombul-ayran-6-x-195-ml-p-b04d5d",
       "category": "Ayran",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:40.101Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__kismet-kazandibi-400-g__46054398",
@@ -3447,24 +3294,7 @@
       "sourceUrl": "https://www.migros.com.tr/kismet-kazandibi-400-g-p-2bebbfe",
       "category": "Geleneksel Sütlü Tatlılar",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
-    },
-    {
-      "id": "migros__barilla-pipette-bukle-makarna-500-g__05030345",
-      "brand": "migros",
-      "title": "Barilla Pipette (Bukle) Makarna 500 G",
-      "discountPercent": 25,
-      "price": 54.71,
-      "originalPrice": 72.95,
-      "priceText": "54,71 TL (eski: 72,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05030345/5030345_1-b09ad0-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/barilla-pipette-bukle-makarna-500-g-p-4cc1c9",
-      "category": "Makarna",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:27.819Z"
     },
     {
       "id": "migros__zuber-nutzilla-kakaolu-findik-kremasi-315-g__07150049",
@@ -3481,24 +3311,7 @@
       "sourceUrl": "https://www.migros.com.tr/zuber-nutzilla-kakaolu-findik-kremasi-315-g-p-6d19e1",
       "category": "Kakao, Fındık Kremaları",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
-    },
-    {
-      "id": "migros__bahcivan-yarim-yagli-laktozsuz-suzme-peynir-500g__10019224",
-      "brand": "migros",
-      "title": "Bahçıvan Yarım Yağlı Laktozsuz Süzme Peynir 500G",
-      "discountPercent": 33,
-      "price": 169.9,
-      "originalPrice": 251.95,
-      "priceText": "169,90 TL (eski: 251,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/10019224/10019224-4e2454-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/bahcivan-yarim-yagli-laktozsuz-suzme-peynir-500g-p-98e198",
-      "category": "Süzme Peynir",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__eti-benimo-lokmalik-cikolatali-biskuvi-80-g__07017799",
@@ -3515,24 +3328,7 @@
       "sourceUrl": "https://www.migros.com.tr/eti-benimo-lokmalik-cikolatali-biskuvi-80-g-p-6b1547",
       "category": "Kaplamalı Bisküvi",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
-    },
-    {
-      "id": "migros__pakmaya-instant-maya-3-lu-30-g__05044803",
-      "brand": "migros",
-      "title": "Pakmaya Instant Maya 3'lü 30 G",
-      "discountPercent": 28,
-      "price": 27.5,
-      "originalPrice": 37.95,
-      "priceText": "27,50 TL (eski: 37,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05044803/05044803-f87466-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/pakmaya-instant-maya-3lu-30-g-p-4cfa43",
-      "category": "Instant Maya",
-      "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__polonez-fume-kaburga-eti-80-g__14901171",
@@ -3549,41 +3345,7 @@
       "sourceUrl": "https://www.migros.com.tr/polonez-fume-kaburga-eti-80-g-p-e35fb3",
       "category": "Dana Füme",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
-    },
-    {
-      "id": "migros__gourmet-gold-kiyilmis-tavuklu-yas-kedi-mamasi-85-g__41025296",
-      "brand": "migros",
-      "title": "Gourmet Gold Kıyılmış Tavuklu Yaş Kedi Maması 85 G",
-      "discountPercent": 30,
-      "price": 48.97,
-      "originalPrice": 69.95,
-      "priceText": "48,97 TL (eski: 69,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41025296/41025296_1-9be2bb-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/gourmet-gold-kiyilmis-tavuklu-yas-kedi-mamasi-85-g-p-271ff10",
-      "category": "Yaş Kedi Maması",
-      "categoryGroup": "pet",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
-    },
-    {
-      "id": "migros__lipton-ice-tea-seftali-4-x-1-l__08059601",
-      "brand": "migros",
-      "title": "Lipton Ice Tea Şeftali 4 x 1 L",
-      "discountPercent": 36,
-      "price": 169.9,
-      "originalPrice": 266,
-      "priceText": "169,90 TL (eski: 266,00 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/08059601/08059601_1-58f504-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/lipton-ice-tea-seftali-4-x-1-l-p-7afad1",
-      "category": "Soğuk Çay",
-      "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "migros__biscolata-mood-bardak-125-g__07019694",
@@ -3600,7 +3362,7 @@
       "sourceUrl": "https://www.migros.com.tr/biscolata-mood-bardak-125-g-p-6b1cae",
       "category": "Kremalı Bisküvi",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.210Z"
     },
     {
       "id": "migros__bagdat-yeni-bahar-40-g__06011213",
@@ -3617,7 +3379,7 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-yeni-bahar-40-g-p-5bb94d",
       "category": "Diğer Baharat",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
     },
     {
       "id": "migros__bagdat-kekik-25-g__06011216",
@@ -3634,24 +3396,211 @@
       "sourceUrl": "https://www.migros.com.tr/bagdat-kekik-25-g-p-5bb950",
       "category": "Kekik",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
-      "id": "migros__miss-soda-plus-lavanta-kokulu-500-g__30130654",
+      "id": "migros__peyman-bahceden-ortaya-karisik-asorti-140-g__08090858",
       "brand": "migros",
-      "title": "Miss Soda Plus Lavanta Kokulu 500 G",
-      "discountPercent": 11,
-      "price": 79.95,
-      "originalPrice": 89.95,
-      "priceText": "79,95 TL (eski: 89,95 TL)",
+      "title": "Peyman Bahçeden Ortaya Karışık Asorti 140 G",
+      "discountPercent": 15,
+      "price": 229.9,
+      "originalPrice": 269.95,
+      "priceText": "229,90 TL (eski: 269,95 TL)",
       "startDate": null,
       "endDate": null,
       "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30130654/30130654_1-218e94-105x105.jpg",
-      "sourceUrl": "https://www.migros.com.tr/miss-soda-plus-lavanta-kokulu-500-g-p-1cbc1de",
-      "category": "Beyazlatıcılar",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/08090858/08090858-76a369-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/peyman-bahceden-ortaya-karisik-asorti-140-g-p-7b74ea",
+      "category": "Karışık Kuruyemiş",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
+    },
+    {
+      "id": "migros__master-potato-2-lii-eksi-krema-ve-orijinal-cips-220-g__05080322",
+      "brand": "migros",
+      "title": "Master Potato 2'lii Ekşi Krema ve Orijinal Cips 220 G",
+      "discountPercent": 45,
+      "price": 99,
+      "originalPrice": 180,
+      "priceText": "99,00 TL (eski: 180,00 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05080322/05080322_1-b7b1c1-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/master-potato-2lii-eksi-krema-ve-orijinal-cips-220-g-p-4d8502",
+      "category": "Patates Cipsi",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
+    },
+    {
+      "id": "migros__felix-sigir-etli-ve-tavuklu-yas-kedi-mamasi-4-x-85-g__41991919",
+      "brand": "migros",
+      "title": "Felix Sığır Etli ve Tavuklu Yaş Kedi Maması 4 x 85 G",
+      "discountPercent": 30,
+      "price": 105,
+      "originalPrice": 150,
+      "priceText": "105,00 TL (eski: 150,00 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41991919/41991919_1-9bc67d-105x105.jpeg",
+      "sourceUrl": "https://www.migros.com.tr/felix-sigir-etli-ve-tavuklu-yas-kedi-mamasi-4-x-85-g-p-280beef",
+      "category": "Yaş Kedi Maması",
+      "categoryGroup": "pet",
+      "scrapedAt": "2027-01-01T06:13:28.008Z"
+    },
+    {
+      "id": "migros__icim-pastorize-sise-sut-1-l__11018882",
+      "brand": "migros",
+      "title": "İçim Pastörize Şişe Süt 1 L",
+      "discountPercent": 11,
+      "price": 95.5,
+      "originalPrice": 107.5,
+      "priceText": "95,50 TL (eski: 107,50 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/11018882/11018882-dd7753-105x105.png",
+      "sourceUrl": "https://www.migros.com.tr/icim-pastorize-sise-sut-1-l-p-a82282",
+      "category": "Günlük Süt",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
+    },
+    {
+      "id": "migros__maret-10-lu-sosis-432-g__14010019",
+      "brand": "migros",
+      "title": "Maret 10'lu Sosis 432 G",
+      "discountPercent": 31,
+      "price": 439,
+      "originalPrice": 639,
+      "priceText": "439,00 TL (eski: 639,00 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/14010019/14010019-807c79-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/maret-10lu-sosis-432-g-p-d5c6a3",
+      "category": "Dana Sosis",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.009Z"
+    },
+    {
+      "id": "migros__erikli-su-12-x-330-ml__08060085",
+      "brand": "migros",
+      "title": "Erikli Su 12 x 330 Ml",
+      "discountPercent": 50,
+      "price": 109,
+      "originalPrice": 219,
+      "priceText": "109,00 TL (eski: 219,00 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/08060085/8060085_1-fe4a88-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/erikli-su-12-x-330-ml-p-7afcb5",
+      "category": "Su",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
+    },
+    {
+      "id": "migros__ariste-bergama-tulum-peyniri-kup-200-g__10010817",
+      "brand": "migros",
+      "title": "Ariste Bergama Tulum Peyniri Küp 200 G",
+      "discountPercent": 29,
+      "price": 262.5,
+      "originalPrice": 369,
+      "priceText": "262,50 TL (eski: 369,00 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/10010817/10010817_1-fc2781-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/ariste-bergama-tulum-peyniri-kup-200-g-p-98c0c1",
+      "category": "Tulum Peyniri",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
+    },
+    {
+      "id": "migros__bahcivan-suzme-peynir-500-g__10013111",
+      "brand": "migros",
+      "title": "Bahçıvan Süzme Peynir 500 G",
+      "discountPercent": 33,
+      "price": 169.9,
+      "originalPrice": 251.95,
+      "priceText": "169,90 TL (eski: 251,95 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/10013111/10013111-826d5a-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/bahcivan-suzme-peynir-500-g-p-98c9b7",
+      "category": "Süzme Peynir",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
+    },
+    {
+      "id": "migros__patos-rolls-aci-kirmizi-biber-aromali-misir-cipsi-185-g__05080180",
+      "brand": "migros",
+      "title": "Patos Rolls Acı Kırmızı Biber Aromalı Mısır Cipsi 185 G",
+      "discountPercent": 33,
+      "price": 54.9,
+      "originalPrice": 82,
+      "priceText": "54,90 TL (eski: 82,00 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05080180/05080180_1-1b8f77-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/patos-rolls-aci-kirmizi-biber-aromali-misir-cipsi-185-g-p-4d8474",
+      "category": "Mısır Cipsi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:40.102Z"
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
+    },
+    {
+      "id": "migros__master-farm-cig-kaju-fistigi-140-g__08079835",
+      "brand": "migros",
+      "title": "Master Farm Çiğ Kaju Fıstığı 140 G",
+      "discountPercent": 20,
+      "price": 119.9,
+      "originalPrice": 149.95,
+      "priceText": "119,90 TL (eski: 149,95 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/08079835/08079835-fc25fe-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/master-farm-cig-kaju-fistigi-140-g-p-7b49db",
+      "category": "Çiğ Kaju",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
+    },
+    {
+      "id": "migros__hayfene-karbonat-390-g__06010115",
+      "brand": "migros",
+      "title": "Hayfene Karbonat 390 G",
+      "discountPercent": 30,
+      "price": 118.97,
+      "originalPrice": 169.95,
+      "priceText": "118,97 TL (eski: 169,95 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/06010115/6010115_1-543415-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/hayfene-karbonat-390-g-p-5bb503",
+      "category": "Diğer Baharat",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
+    },
+    {
+      "id": "migros__duru-baldo-pirinc-1-kg__01015883",
+      "brand": "migros",
+      "title": "Duru Baldo Pirinç 1 Kg",
+      "discountPercent": 33,
+      "price": 109.95,
+      "originalPrice": 164.95,
+      "priceText": "109,95 TL (eski: 164,95 TL)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/01015883/01015883_1-3eab2f-105x105.jpg",
+      "sourceUrl": "https://www.migros.com.tr/duru-baldo-pirinc-1-kg-p-f804b",
+      "category": "Baldo Pirinç",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:28.211Z"
     },
     {
       "id": "bim__citir-tavuk-parcalari__aktuel-urunler-citir-tavuk-parcalari-21-12-aktuel-aspx",
@@ -3668,7 +3617,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/citir-tavuk-parcalari-21-12/aktuel.aspx",
       "category": "BANVİT",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.672Z"
+      "scrapedAt": "2027-01-01T06:13:29.460Z"
     },
     {
       "id": "bim__0-5-yagli-sut__aktuel-urunler-0-5-yagli-sut-21-12-aktuel-aspx",
@@ -3685,7 +3634,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/-0-5-yagli-sut-21-12/aktuel.aspx",
       "category": "YÖRSAN",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.673Z"
+      "scrapedAt": "2027-01-01T06:13:29.460Z"
     },
     {
       "id": "bim__tam-yagli-taze-kasar-peyniri__aktuel-urunler-tam-yagli-taze-kasar-peyniri-21-12-aktuel-aspx",
@@ -3702,7 +3651,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tam-yagli-taze-kasar-peyniri-21-12/aktuel.aspx",
       "category": "Sümeli",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.674Z"
+      "scrapedAt": "2027-01-01T06:13:29.461Z"
     },
     {
       "id": "bim__tam-yagli-yumusak-suzme-peynir__aktuel-urunler-tam-yagli-yumusak-suzme-peynir-21-12-aktuel-aspx",
@@ -3719,7 +3668,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tam-yagli-yumusak-suzme-peynir-21-12/aktuel.aspx",
       "category": "Dost",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.674Z"
+      "scrapedAt": "2027-01-01T06:13:29.461Z"
     },
     {
       "id": "bim__yarim-yagli-olgunlastirilmis-grana-padano__aktuel-urunler-yarim-yagli-olgunlastirilmis-grana-padano-21-12-aktuel-aspx",
@@ -3736,7 +3685,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/yarim-yagli-olgunlastirilmis-grana-padano-21-12/aktuel.aspx",
       "category": "Cheese Time",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.675Z"
+      "scrapedAt": "2027-01-01T06:13:29.462Z"
     },
     {
       "id": "bim__tam-yagli-beyaz-peynir__aktuel-urunler-tam-yagli-beyaz-peynir-21-12-aktuel-aspx",
@@ -3753,7 +3702,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tam-yagli-beyaz-peynir-21-12/aktuel.aspx",
       "category": "Torku",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.675Z"
+      "scrapedAt": "2027-01-01T06:13:29.462Z"
     },
     {
       "id": "bim__tam-yagli-surulebilir-taze-peynir__aktuel-urunler-tam-yagli-surulebilir-taze-peynir-21-12-aktuel-aspx",
@@ -3770,7 +3719,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tam-yagli-surulebilir-taze-peynir-21-12/aktuel.aspx",
       "category": "Torku",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.675Z"
+      "scrapedAt": "2027-01-01T06:13:29.462Z"
     },
     {
       "id": "bim__tam-yagli-klasik-jersey-inek-peyniri__aktuel-urunler-tam-yagli-klasik-jersey-inek-peyniri-21-12-aktuel-aspx",
@@ -3787,7 +3736,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tam-yagli-klasik-jersey-inek-peyniri-21-12/aktuel.aspx",
       "category": "Akpınar",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.675Z"
+      "scrapedAt": "2027-01-01T06:13:29.462Z"
     },
     {
       "id": "bim__eritme-peynir__aktuel-urunler-eritme-peynir-21-12-aktuel-aspx",
@@ -3804,7 +3753,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/eritme-peynir-21-12/aktuel.aspx",
       "category": "Peysan",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.676Z"
+      "scrapedAt": "2027-01-01T06:13:29.463Z"
     },
     {
       "id": "bim__cilek-aromali-yogurt__aktuel-urunler-cilek-aromali-yogurt-21-12-aktuel-aspx",
@@ -3821,7 +3770,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cilek-aromali-yogurt-21-12/aktuel.aspx",
       "category": "Süprix Starwars Danone",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.676Z"
+      "scrapedAt": "2027-01-01T06:13:29.463Z"
     },
     {
       "id": "bim__fistikli-hindi-salam__aktuel-urunler-fistikli-hindi-salam-21-12-aktuel-aspx",
@@ -3838,7 +3787,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/fistikli-hindi-salam-21-12/aktuel.aspx",
       "category": "Polonez",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.676Z"
+      "scrapedAt": "2027-01-01T06:13:29.463Z"
     },
     {
       "id": "bim__dana-fume-et__aktuel-urunler-dana-fume-et-21-12-aktuel-aspx",
@@ -3855,7 +3804,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/dana-fume-et-21-12/aktuel.aspx",
       "category": "Elit",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.676Z"
+      "scrapedAt": "2027-01-01T06:13:29.463Z"
     },
     {
       "id": "bim__hindi-kekikli-rosto-fume__aktuel-urunler-hindi-kekikli-rosto-fume-21-12-aktuel-aspx",
@@ -3872,7 +3821,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/hindi-kekikli-rosto-fume-21-12/aktuel.aspx",
       "category": "Mortella",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.677Z"
+      "scrapedAt": "2027-01-01T06:13:29.463Z"
     },
     {
       "id": "bim__dana-kofte__aktuel-urunler-dana-kofte-21-12-aktuel-aspx",
@@ -3889,7 +3838,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/dana-kofte-21-12/aktuel.aspx",
       "category": "Aytaç",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.677Z"
+      "scrapedAt": "2027-01-01T06:13:29.464Z"
     },
     {
       "id": "bim__pilic-julyen-sosis__aktuel-urunler-pilic-julyen-sosis-21-12-aktuel-aspx",
@@ -3906,7 +3855,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/pilic-julyen-sosis-21-12/aktuel.aspx",
       "category": "Aytaç",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.677Z"
+      "scrapedAt": "2027-01-01T06:13:29.464Z"
     },
     {
       "id": "bim__cilekli-quark__aktuel-urunler-cilekli-quark-21-12-aktuel-aspx",
@@ -3923,7 +3872,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cilekli-quark-21-12/aktuel.aspx",
       "category": "Sek",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.677Z"
+      "scrapedAt": "2027-01-01T06:13:29.464Z"
     },
     {
       "id": "bim__pilic-doner__aktuel-urunler-pilic-doner-21-12-aktuel-aspx",
@@ -3940,7 +3889,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/pilic-doner-21-12/aktuel.aspx",
       "category": "Hastavuk",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.677Z"
+      "scrapedAt": "2027-01-01T06:13:29.464Z"
     },
     {
       "id": "bim__kuzu-kol-kapama-gerdan__aktuel-urunler-kuzu-kol-kapama-21-12-aktuel-aspx",
@@ -3957,7 +3906,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kuzu-kol-kapama-21-12/aktuel.aspx",
       "category": "Paşalı kg",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.678Z"
+      "scrapedAt": "2027-01-01T06:13:29.464Z"
     },
     {
       "id": "bim__cikolata-karamel-puding__aktuel-urunler-cikolata-karamel-puding-21-12-aktuel-aspx",
@@ -3974,7 +3923,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cikolata--karamel-puding-21-12/aktuel.aspx",
       "category": "Danette",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.678Z"
+      "scrapedAt": "2027-01-01T06:13:29.465Z"
     },
     {
       "id": "bim__profiterol__aktuel-urunler-profiterol-21-12-aktuel-aspx",
@@ -3991,7 +3940,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/profiterol-21-12/aktuel.aspx",
       "category": "Sweet Heaven",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.678Z"
+      "scrapedAt": "2027-01-01T06:13:29.465Z"
     },
     {
       "id": "bim__sutlu-beyaz-cikolatali-bogurtlen__aktuel-urunler-sutlu-beyaz-cikolatali-bogurtlen-21-12-aktuel-aspx",
@@ -4008,7 +3957,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/sutlu--beyaz-cikolatali-bogurtlen-21-12/aktuel.aspx",
       "category": "Smart Harvest",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.678Z"
+      "scrapedAt": "2027-01-01T06:13:29.465Z"
     },
     {
       "id": "bim__bogurtlen-smart__aktuel-urunler-bogurtlen-smart-21-12-aktuel-aspx",
@@ -4025,7 +3974,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/bogurtlen-smart-21-12/aktuel.aspx",
       "category": "Harvest",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.678Z"
+      "scrapedAt": "2027-01-01T06:13:29.465Z"
     },
     {
       "id": "bim__naturel-sizma-zeytinyagi__aktuel-urunler-naturel-sizma-zeytinyagi-21-12-aktuel-aspx",
@@ -4042,7 +3991,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/naturel-sizma-zeytinyagi-21-12/aktuel.aspx",
       "category": "ALSAN",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.679Z"
+      "scrapedAt": "2027-01-01T06:13:29.465Z"
     },
     {
       "id": "bim__misir-yagi__aktuel-urunler-misir-yagi-21-12-aktuel-aspx",
@@ -4059,7 +4008,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-yagi-21-12/aktuel.aspx",
       "category": "SAFYA",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.679Z"
+      "scrapedAt": "2027-01-01T06:13:29.465Z"
     },
     {
       "id": "bim__baldo-pirinc__aktuel-urunler-baldo-pirinc-21-12-aktuel-aspx",
@@ -4076,7 +4025,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/baldo-pirinc-21-12/aktuel.aspx",
       "category": "Efsane",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.679Z"
+      "scrapedAt": "2027-01-01T06:13:29.466Z"
     },
     {
       "id": "bim__bulgur-cesitleri__aktuel-urunler-bulgur-cesitleri-21-12-aktuel-aspx",
@@ -4093,7 +4042,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/bulgur-cesitleri-21-12/aktuel.aspx",
       "category": "Duru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.679Z"
+      "scrapedAt": "2027-01-01T06:13:29.466Z"
     },
     {
       "id": "bim__tam-bugday-unlu-lavas__aktuel-urunler-tam-bugday-unlu-lavas-21-12-aktuel-aspx",
@@ -4110,7 +4059,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tam-bugday-unlu-lavas-21-12/aktuel.aspx",
       "category": "Untad",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.679Z"
+      "scrapedAt": "2027-01-01T06:13:29.466Z"
     },
     {
       "id": "bim__glutensiz-yulafli-hashasli-tatli-ekmek__aktuel-urunler-glutensiz-yulafli-hashasli-tatli-ekmek-21-12-aktuel-aspx",
@@ -4127,7 +4076,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/glutensiz-yulafli-hashasli-tatli-ekmek-21-12/aktuel.aspx",
       "category": "Ridada Natcake",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.680Z"
+      "scrapedAt": "2027-01-01T06:13:29.466Z"
     },
     {
       "id": "bim__meze-cesitleri__aktuel-urunler-meze-cesitleri-21-12-aktuel-aspx",
@@ -4144,7 +4093,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/meze-cesitleri-21-12/aktuel.aspx",
       "category": "Mezzet",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.680Z"
+      "scrapedAt": "2027-01-01T06:13:29.467Z"
     },
     {
       "id": "bim__ketcap-cesitleri__aktuel-urunler-ketcap-cesitleri-21-12-aktuel-aspx",
@@ -4161,7 +4110,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/ketcap-cesitleri-21-12/aktuel.aspx",
       "category": "Tat",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.680Z"
+      "scrapedAt": "2027-01-01T06:13:29.467Z"
     },
     {
       "id": "bim__ranch-cesitleri__aktuel-urunler-ranch-cesitleri-21-12-aktuel-aspx",
@@ -4178,7 +4127,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/ranch-cesitleri-21-12/aktuel.aspx",
       "category": "Burcu",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.681Z"
+      "scrapedAt": "2027-01-01T06:13:29.467Z"
     },
     {
       "id": "bim__mayonez__aktuel-urunler-mayonez-21-12-aktuel-aspx",
@@ -4195,7 +4144,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/mayonez-21-12/aktuel.aspx",
       "category": "Burcu",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:41.681Z"
+      "scrapedAt": "2027-01-01T06:13:29.468Z"
     },
     {
       "id": "bim__garnitur__aktuel-urunler-garnitur-21-12-aktuel-aspx",
@@ -4212,7 +4161,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/garnitur-21-12/aktuel.aspx",
       "category": "Burcu",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.681Z"
+      "scrapedAt": "2027-01-01T06:13:29.468Z"
     },
     {
       "id": "bim__peynir-dolgulu-biber-tursusu-cesitleri__aktuel-urunler-peynir-dolgulu-biber-tursusu-cesitleri-21-12-aktuel-aspx",
@@ -4229,7 +4178,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/peynir-dolgulu-biber-tursusu-cesitleri-21-12/aktuel.aspx",
       "category": "Un’aurora Olive",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.682Z"
+      "scrapedAt": "2027-01-01T06:13:29.468Z"
     },
     {
       "id": "bim__korili-noodle__aktuel-urunler-korili-noodle-21-12-aktuel-aspx",
@@ -4246,7 +4195,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/korili-noodle-21-12/aktuel.aspx",
       "category": "Makarolli",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.682Z"
+      "scrapedAt": "2027-01-01T06:13:29.468Z"
     },
     {
       "id": "bim__terem-sivi-margarin__aktuel-urunler-terem-sivi-margarin-21-12-aktuel-aspx",
@@ -4263,7 +4212,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/terem-sivi-margarin-21-12/aktuel.aspx",
       "category": "Ülker",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.682Z"
+      "scrapedAt": "2027-01-01T06:13:29.469Z"
     },
     {
       "id": "bim__lahana-tursusu__aktuel-urunler-lahana-tursusu-21-12-aktuel-aspx",
@@ -4280,7 +4229,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/lahana-tursusu-21-12/aktuel.aspx",
       "category": "İlya",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.682Z"
+      "scrapedAt": "2027-01-01T06:13:29.469Z"
     },
     {
       "id": "bim__yaprak-sarma-lahana-sarma__aktuel-urunler-yaprak-sarma-lahana-sarma-21-12-aktuel-aspx",
@@ -4297,7 +4246,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/yaprak-sarma--lahana-sarma-21-12/aktuel.aspx",
       "category": "Mezzet",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.683Z"
+      "scrapedAt": "2027-01-01T06:13:29.469Z"
     },
     {
       "id": "bim__kakao-kremali-kruvasan__aktuel-urunler-kakao-kremali-kruvasan-21-12-aktuel-aspx",
@@ -4314,7 +4263,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kakao-kremali-kruvasan-21-12/aktuel.aspx",
       "category": "7Days",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.683Z"
+      "scrapedAt": "2027-01-01T06:13:29.469Z"
     },
     {
       "id": "bim__kakao-glazurlu-cupcake__aktuel-urunler-kakao-glazurlu-cupcake-21-12-aktuel-aspx",
@@ -4331,7 +4280,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kakao-glazurlu-cupcake-21-12/aktuel.aspx",
       "category": "Dr.Oetker",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.683Z"
+      "scrapedAt": "2027-01-01T06:13:29.469Z"
     },
     {
       "id": "bim__karamel-parcali-puding__aktuel-urunler-karamel-parcali-puding-21-12-aktuel-aspx",
@@ -4348,7 +4297,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/karamel-parcali-puding-21-12/aktuel.aspx",
       "category": "Dr.Oetker",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.683Z"
+      "scrapedAt": "2027-01-01T06:13:29.470Z"
     },
     {
       "id": "bim__tartolet-220-g-profiterol-245-g__aktuel-urunler-tartolet-220-g-profiterol-245-g-21-12-aktuel-aspx",
@@ -4365,7 +4314,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tartolet-220-g--profiterol-245-g-21-12/aktuel.aspx",
       "category": "Sinangil",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.684Z"
+      "scrapedAt": "2027-01-01T06:13:29.470Z"
     },
     {
       "id": "bim__cesni-cesitleri__aktuel-urunler-cesni-cesitleri-21-12-aktuel-aspx",
@@ -4382,7 +4331,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cesni-cesitleri-21-12/aktuel.aspx",
       "category": "Knorr",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.684Z"
+      "scrapedAt": "2027-01-01T06:13:29.470Z"
     },
     {
       "id": "bim__sriracha-sarimsakli-aci-biber-sosu__aktuel-urunler-sriracha-sarimsakli-aci-biber-sosu-21-12-aktuel-aspx",
@@ -4399,7 +4348,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/sriracha-sarimsakli-aci-biber-sosu-21-12/aktuel.aspx",
       "category": "Seres",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.684Z"
+      "scrapedAt": "2027-01-01T06:13:29.470Z"
     },
     {
       "id": "bim__pesto-makarna-sosu__aktuel-urunler-pesto-makarna-sosu-21-12-aktuel-aspx",
@@ -4416,7 +4365,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/pesto-makarna-sosu-21-12/aktuel.aspx",
       "category": "Barilla",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.684Z"
+      "scrapedAt": "2027-01-01T06:13:29.470Z"
     },
     {
       "id": "bim__kahve-surubu-cesitleri__aktuel-urunler-kahve-surubu-cesitleri-21-12-aktuel-aspx",
@@ -4433,7 +4382,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kahve-surubu-cesitleri-21-12/aktuel.aspx",
       "category": "Kent Boringer",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.684Z"
+      "scrapedAt": "2027-01-01T06:13:29.471Z"
     },
     {
       "id": "bim__cikolata-sos-cesitleri__aktuel-urunler-cikolata-sos-cesitleri-21-12-aktuel-aspx",
@@ -4450,7 +4399,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cikolata-sos-cesitleri-21-12/aktuel.aspx",
       "category": "Swedent",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.685Z"
+      "scrapedAt": "2027-01-01T06:13:29.471Z"
     },
     {
       "id": "bim__patlamis-misir__aktuel-urunler-patlamis-misir-21-12-aktuel-aspx",
@@ -4467,7 +4416,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/patlamis-misir-21-12/aktuel.aspx",
       "category": "PARTY",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.685Z"
+      "scrapedAt": "2027-01-01T06:13:29.471Z"
     },
     {
       "id": "bim__antep-fistigi__aktuel-urunler-antep-fistigi-21-12-aktuel-aspx",
@@ -4484,7 +4433,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/antep-fistigi-21-12/aktuel.aspx",
       "category": "RAFIK",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.685Z"
+      "scrapedAt": "2027-01-01T06:13:29.471Z"
     },
     {
       "id": "bim__misir-cipsi-cesitleri__aktuel-urunler-misir-cipsi-cesitleri-21-12-aktuel-aspx",
@@ -4501,7 +4450,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cipsi-cesitleri-21-12/aktuel.aspx",
       "category": "Party Rulo",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.688Z"
+      "scrapedAt": "2027-01-01T06:13:29.474Z"
     },
     {
       "id": "bim__misir-cerezi__aktuel-urunler-misir-cerezi-21-12-aktuel-aspx",
@@ -4518,7 +4467,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cerezi-21-12/aktuel.aspx",
       "category": "Çerezza",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.685Z"
+      "scrapedAt": "2027-01-01T06:13:29.472Z"
     },
     {
       "id": "bim__patates-cipsi__aktuel-urunler-patates-cipsi-21-12-aktuel-aspx",
@@ -4535,7 +4484,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/patates-cipsi-21-12/aktuel.aspx",
       "category": "Long Chips",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.688Z"
+      "scrapedAt": "2027-01-01T06:13:29.475Z"
     },
     {
       "id": "bim__patates-cipsi-tirtikli__aktuel-urunler-patates-cipsi-tirtikli-21-12-aktuel-aspx",
@@ -4552,7 +4501,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/patates-cipsi-tirtikli-21-12/aktuel.aspx",
       "category": "Patito",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.686Z"
+      "scrapedAt": "2027-01-01T06:13:29.472Z"
     },
     {
       "id": "bim__patates-cipsi__aktuel-urunler-patates-cipsi-patito-135-g-aci-biber-ve-limon-aromali-21-12-aktue",
@@ -4569,7 +4518,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/patates-cipsi-patito-135-g--aci-biber-ve-limon-aromali-21-12/aktuel.aspx",
       "category": "Patito",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.686Z"
+      "scrapedAt": "2027-01-01T06:13:29.472Z"
     },
     {
       "id": "bim__karisik-kuruyemis-protein-mix__aktuel-urunler-karisik-kuruyemis-protein-mix-21-12-aktuel-aspx",
@@ -4586,7 +4535,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/karisik-kuruyemis-protein-mix-21-12/aktuel.aspx",
       "category": "Peyman",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.686Z"
+      "scrapedAt": "2027-01-01T06:13:29.472Z"
     },
     {
       "id": "bim__beyaz-leblebi__aktuel-urunler-beyaz-leblebi-21-12-aktuel-aspx",
@@ -4603,7 +4552,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/beyaz-leblebi-21-12/aktuel.aspx",
       "category": "Seyran",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.686Z"
+      "scrapedAt": "2027-01-01T06:13:29.473Z"
     },
     {
       "id": "bim__kavrulmus-kabuklu-makademya__aktuel-urunler-kavrulmus-kabuklu-makademya-21-12-aktuel-aspx",
@@ -4620,7 +4569,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kavrulmus-kabuklu-makademya-21-12/aktuel.aspx",
       "category": "Keyifçe",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.687Z"
+      "scrapedAt": "2027-01-01T06:13:29.473Z"
     },
     {
       "id": "bim__karisik-kuruyemis__aktuel-urunler-karisik-kuruyemis-21-12-aktuel-aspx",
@@ -4637,7 +4586,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/karisik-kuruyemis-21-12/aktuel.aspx",
       "category": "Keyifçe",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.687Z"
+      "scrapedAt": "2027-01-01T06:13:29.473Z"
     },
     {
       "id": "bim__tuzlu-yer-fistigi__aktuel-urunler-tuzlu-yer-fistigi-21-12-aktuel-aspx",
@@ -4654,7 +4603,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tuzlu-yer-fistigi-21-12/aktuel.aspx",
       "category": "Emsal",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.687Z"
+      "scrapedAt": "2027-01-01T06:13:29.473Z"
     },
     {
       "id": "bim__soslu-cips-fistik__aktuel-urunler-soslu-cips-fistik-21-12-aktuel-aspx",
@@ -4671,7 +4620,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/soslu-cips-fistik-21-12/aktuel.aspx",
       "category": "Seyran",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.687Z"
+      "scrapedAt": "2027-01-01T06:13:29.473Z"
     },
     {
       "id": "bim__nohut-cipsi-cesitleri__aktuel-urunler-nohut-cipsi-cesitleri-21-12-aktuel-aspx",
@@ -4688,7 +4637,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/nohut-cipsi-cesitleri-21-12/aktuel.aspx",
       "category": "Züber",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.687Z"
+      "scrapedAt": "2027-01-01T06:13:29.474Z"
     },
     {
       "id": "bim__misir-cerezi__aktuel-urunler-misir-cerezi-cerezza-dev-145-g-yer-fistikli-21-12-aktuel-aspx",
@@ -4705,7 +4654,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cerezi-cerezza-dev-145-g--yer-fistikli-21-12/aktuel.aspx",
       "category": "Çerezza Dev",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.688Z"
+      "scrapedAt": "2027-01-01T06:13:29.474Z"
     },
     {
       "id": "bim__baklagil-cipsi__aktuel-urunler-baklagil-cipsi-21-12-aktuel-aspx",
@@ -4722,7 +4671,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/baklagil-cipsi-21-12/aktuel.aspx",
       "category": "Potamya",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.688Z"
+      "scrapedAt": "2027-01-01T06:13:29.474Z"
     },
     {
       "id": "bim__misir-cerezi-cesitleri__aktuel-urunler-misir-cerezi-cesitleri-21-12-aktuel-aspx",
@@ -4739,7 +4688,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cerezi-cesitleri-21-12/aktuel.aspx",
       "category": "Rixy",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.688Z"
+      "scrapedAt": "2027-01-01T06:13:29.475Z"
     },
     {
       "id": "bim__misir-cipsi__aktuel-urunler-misir-cipsi-21-12-aktuel-aspx",
@@ -4756,7 +4705,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cipsi-21-12/aktuel.aspx",
       "category": "Patos",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.689Z"
+      "scrapedAt": "2027-01-01T06:13:29.476Z"
     },
     {
       "id": "bim__karabugday-patlagi__aktuel-urunler-karabugday-patlagi-21-12-aktuel-aspx",
@@ -4773,7 +4722,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/karabugday-patlagi-21-12/aktuel.aspx",
       "category": "Orvega",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.689Z"
+      "scrapedAt": "2027-01-01T06:13:29.476Z"
     },
     {
       "id": "bim__kuru-meyve-cesitleri__aktuel-urunler-kuru-meyve-cesitleri-21-12-aktuel-aspx",
@@ -4790,7 +4739,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kuru-meyve-cesitleri-21-12/aktuel.aspx",
       "category": "Dokuru",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.689Z"
+      "scrapedAt": "2027-01-01T06:13:29.476Z"
     },
     {
       "id": "bim__protein-bar__aktuel-urunler-protein-bar-21-12-aktuel-aspx",
@@ -4807,7 +4756,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/protein-bar-21-12/aktuel.aspx",
       "category": "Trubar",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.689Z"
+      "scrapedAt": "2027-01-01T06:13:29.476Z"
     },
     {
       "id": "bim__asilabilir-havlu__aktuel-urunler-asilabilir-havlu-21-12-aktuel-aspx",
@@ -4824,7 +4773,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/asilabilir-havlu-21-12/aktuel.aspx",
       "category": "QUEEN",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.689Z"
+      "scrapedAt": "2027-01-01T06:13:29.477Z"
     },
     {
       "id": "bim__dogal-dis-macunu__aktuel-urunler-dogal-dis-macunu-21-12-aktuel-aspx",
@@ -4841,7 +4790,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/dogal-dis-macunu-21-12/aktuel.aspx",
       "category": "POWERDENT",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.690Z"
+      "scrapedAt": "2027-01-01T06:13:29.477Z"
     },
     {
       "id": "bim__bebek-bezi__aktuel-urunler-bebek-bezi-21-12-aktuel-aspx",
@@ -4858,7 +4807,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/bebek-bezi-21-12/aktuel.aspx",
       "category": "Sleepy Extra",
       "categoryGroup": "bebek",
-      "scrapedAt": "2026-12-31T23:20:41.690Z"
+      "scrapedAt": "2027-01-01T06:13:29.477Z"
     },
     {
       "id": "bim__hindistan-cevizi-yagli-islak-mendil__aktuel-urunler-hindistan-cevizi-yagli-islak-mendil-21-12-aktuel-aspx",
@@ -4875,7 +4824,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/hindistan-cevizi-yagli-islak-mendil-21-12/aktuel.aspx",
       "category": "Uni Baby Soft Care",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.690Z"
+      "scrapedAt": "2027-01-01T06:13:29.478Z"
     },
     {
       "id": "bim__extra-uzun-gece-hijyenik-ped__aktuel-urunler-extra-uzun-gece-hijyenik-ped-21-12-aktuel-aspx",
@@ -4892,7 +4841,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/extra-uzun-gece-hijyenik-ped-21-12/aktuel.aspx",
       "category": "Scarlett",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.691Z"
+      "scrapedAt": "2027-01-01T06:13:29.478Z"
     },
     {
       "id": "bim__desenli-pecete__aktuel-urunler-desenli-pecete-21-12-aktuel-aspx",
@@ -4909,7 +4858,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/desenli-pecete-21-12/aktuel.aspx",
       "category": "Queen",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.691Z"
+      "scrapedAt": "2027-01-01T06:13:29.478Z"
     },
     {
       "id": "bim__sampuan__aktuel-urunler-sampuan-21-12-aktuel-aspx",
@@ -4926,7 +4875,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/sampuan-21-12/aktuel.aspx",
       "category": "Elidor",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.691Z"
+      "scrapedAt": "2027-01-01T06:13:29.479Z"
     },
     {
       "id": "bim__comfort-sprey__aktuel-urunler-comfort-sprey-21-12-aktuel-aspx",
@@ -4943,7 +4892,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/comfort-sprey-21-12/aktuel.aspx",
       "category": "Yumoş",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.692Z"
+      "scrapedAt": "2027-01-01T06:13:29.479Z"
     },
     {
       "id": "bim__kagit-yuz-maskesi-pdrn__aktuel-urunler-kagit-yuz-maskesi-pdrn-21-12-aktuel-aspx",
@@ -4960,7 +4909,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kagit-yuz-maskesi-pdrn-21-12/aktuel.aspx",
       "category": "Shincos.Lab",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.692Z"
+      "scrapedAt": "2027-01-01T06:13:29.479Z"
     },
     {
       "id": "bim__yuz-temizleme-kopugu-pdrn__aktuel-urunler-yuz-temizleme-kopugu-pdrn-21-12-aktuel-aspx",
@@ -4977,7 +4926,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/yuz-temizleme-kopugu-pdrn-21-12/aktuel.aspx",
       "category": "Shincos.Lab",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.692Z"
+      "scrapedAt": "2027-01-01T06:13:29.480Z"
     },
     {
       "id": "bim__serum-pdrn__aktuel-urunler-serum-pdrn-21-12-aktuel-aspx",
@@ -4994,7 +4943,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/serum-pdrn-21-12/aktuel.aspx",
       "category": "Shincos.Lab",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.693Z"
+      "scrapedAt": "2027-01-01T06:13:29.480Z"
     },
     {
       "id": "bim__tonik-pdrn__aktuel-urunler-tonik-pdrn-21-12-aktuel-aspx",
@@ -5011,7 +4960,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/tonik-pdrn-21-12/aktuel.aspx",
       "category": "Shincos.Lab",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.693Z"
+      "scrapedAt": "2027-01-01T06:13:29.480Z"
     },
     {
       "id": "bim__maskara__aktuel-urunler-maskara-21-12-aktuel-aspx",
@@ -5028,7 +4977,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/maskara-21-12/aktuel.aspx",
       "category": "Embeauty",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.693Z"
+      "scrapedAt": "2027-01-01T06:13:29.480Z"
     },
     {
       "id": "bim__dis-fircasi__aktuel-urunler-dis-fircasi-21-12-aktuel-aspx",
@@ -5045,7 +4994,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/dis-fircasi-21-12/aktuel.aspx",
       "category": "Powerdent",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.693Z"
+      "scrapedAt": "2027-01-01T06:13:29.481Z"
     },
     {
       "id": "bim__deodorant-150-ml-tiras-kopugu-300-ml-set__aktuel-urunler-deodorant-150-ml-tiras-kopugu-21-12-aktuel-aspx",
@@ -5062,7 +5011,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/deodorant-150-ml--tiras-kopugu-21-12/aktuel.aspx",
       "category": "Man’s",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.694Z"
+      "scrapedAt": "2027-01-01T06:13:29.481Z"
     },
     {
       "id": "bim__sac-maskesi__aktuel-urunler-sac-maskesi-21-12-aktuel-aspx",
@@ -5079,7 +5028,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/sac-maskesi-21-12/aktuel.aspx",
       "category": "Dermokil",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:41.694Z"
+      "scrapedAt": "2027-01-01T06:13:29.481Z"
     },
     {
       "id": "bim__vucut-spreyi__aktuel-urunler-vucut-spreyi-21-12-aktuel-aspx",
@@ -5096,7 +5045,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/vucut-spreyi-21-12/aktuel.aspx",
       "category": "Prize",
       "categoryGroup": "elektronik",
-      "scrapedAt": "2026-12-31T23:20:41.694Z"
+      "scrapedAt": "2027-01-01T06:13:29.482Z"
     },
     {
       "id": "bim__kopuk-sabun__aktuel-urunler-kopuk-sabun-21-12-aktuel-aspx",
@@ -5113,7 +5062,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kopuk-sabun-21-12/aktuel.aspx",
       "category": "Pereja",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.695Z"
+      "scrapedAt": "2027-01-01T06:13:29.482Z"
     },
     {
       "id": "bim__yuzey-temizlik-havlusu-soda-serisi__aktuel-urunler-yuzey-temizlik-havlusu-soda-serisi-21-12-aktuel-aspx",
@@ -5130,7 +5079,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/yuzey-temizlik-havlusu-soda-serisi-21-12/aktuel.aspx",
       "category": "Sleepy",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.695Z"
+      "scrapedAt": "2027-01-01T06:13:29.482Z"
     },
     {
       "id": "bim__bulasik-makinesi-kapsul__aktuel-urunler-bulasik-makinesi-kapsul-21-12-aktuel-aspx",
@@ -5147,7 +5096,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/bulasik-makinesi-kapsul-21-12/aktuel.aspx",
       "category": "Fairy Platinum Fresh",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.695Z"
+      "scrapedAt": "2027-01-01T06:13:29.483Z"
     },
     {
       "id": "bim__wc-blok-mavi-su__aktuel-urunler-wc-blok-mavi-su-21-12-aktuel-aspx",
@@ -5164,7 +5113,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/wc-blok-mavi-su-21-12/aktuel.aspx",
       "category": "Mr.Muscle",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.696Z"
+      "scrapedAt": "2027-01-01T06:13:29.483Z"
     },
     {
       "id": "bim__infinity-sprey__aktuel-urunler-infinity-sprey-cif-280-ml-lotus-deniz-tuzu-misket-limon-limon-otu",
@@ -5181,7 +5130,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/infinity-sprey-cif-280-ml--lotus-deniz-tuzu--misket-limon-limon-otu-21-12/aktuel.aspx",
       "category": "Cif",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.696Z"
+      "scrapedAt": "2027-01-01T06:13:29.483Z"
     },
     {
       "id": "bim__cop-torbasi-cesitleri__aktuel-urunler-cop-torbasi-cesitleri-21-12-aktuel-aspx",
@@ -5198,7 +5147,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cop-torbasi-cesitleri-21-12/aktuel.aspx",
       "category": "Sera",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.697Z"
+      "scrapedAt": "2027-01-01T06:13:29.484Z"
     },
     {
       "id": "bim__camasir-suyu__aktuel-urunler-camasir-suyu-21-12-aktuel-aspx",
@@ -5215,7 +5164,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/camasir-suyu-21-12/aktuel.aspx",
       "category": "Güldal",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.697Z"
+      "scrapedAt": "2027-01-01T06:13:29.484Z"
     },
     {
       "id": "bim__toz-deterjan__aktuel-urunler-toz-deterjan-21-12-aktuel-aspx",
@@ -5232,7 +5181,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/toz-deterjan-21-12/aktuel.aspx",
       "category": "Aquabor",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.697Z"
+      "scrapedAt": "2027-01-01T06:13:29.484Z"
     },
     {
       "id": "bim__sivi-bulasik-deterjani-arap-sabunlu__aktuel-urunler-sivi-bulasik-deterjani-arap-sabunlu-21-12-aktuel-aspx",
@@ -5249,7 +5198,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/sivi-bulasik-deterjani-arap-sabunlu-21-12/aktuel.aspx",
       "category": "Nazar",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.697Z"
+      "scrapedAt": "2027-01-01T06:13:29.484Z"
     },
     {
       "id": "bim__robot-supurge-solusyonu__aktuel-urunler-robot-supurge-solusyonu-21-12-aktuel-aspx",
@@ -5266,7 +5215,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/robot-supurge-solusyonu-21-12/aktuel.aspx",
       "category": "Rasne",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:41.697Z"
+      "scrapedAt": "2027-01-01T06:13:29.484Z"
     },
     {
       "id": "bim__bitkisel-sivi-camasir-deterjani__aktuel-urunler-bitkisel-sivi-camasir-deterjani-21-12-aktuel-aspx",
@@ -5283,7 +5232,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/bitkisel-sivi-camasir-deterjani-21-12/aktuel.aspx",
       "category": "Life By Fakir",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.698Z"
+      "scrapedAt": "2027-01-01T06:13:29.484Z"
     },
     {
       "id": "bim__bitkisel-konsantre-yumusatici__aktuel-urunler-bitkisel-konsantre-yumusatici-21-12-aktuel-aspx",
@@ -5300,7 +5249,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/bitkisel-konsantre-yumusatici-21-12/aktuel.aspx",
       "category": "Life By Fakir",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:41.698Z"
+      "scrapedAt": "2027-01-01T06:13:29.485Z"
     },
     {
       "id": "bim__ayran__aktuel-urunler-ayran-21-12-aktuel-aspx",
@@ -5317,7 +5266,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/ayran-21-12/aktuel.aspx",
       "category": "Sek",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:41.698Z"
+      "scrapedAt": "2027-01-01T06:13:29.485Z"
     },
     {
       "id": "bim__yarim-yagli-yogurt__aktuel-urunler-yarim-yagli-yogurt-21-12-aktuel-aspx",
@@ -5334,7 +5283,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/yarim-yagli-yogurt-21-12/aktuel.aspx",
       "category": "Dost",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.698Z"
+      "scrapedAt": "2027-01-01T06:13:29.485Z"
     },
     {
       "id": "bim__kakaolu-sut__aktuel-urunler-kakaolu-sut-21-12-aktuel-aspx",
@@ -5351,7 +5300,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/kakaolu-sut-21-12/aktuel.aspx",
       "category": "Dostino",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.698Z"
+      "scrapedAt": "2027-01-01T06:13:29.485Z"
     },
     {
       "id": "bim__cilek-aromali-yogurt-yocrush__aktuel-urunler-cilek-aromali-yogurt-yocrush-21-12-aktuel-aspx",
@@ -5368,7 +5317,7 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/cilek-aromali-yogurt-yocrush-21-12/aktuel.aspx",
       "category": "Danone",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:41.699Z"
+      "scrapedAt": "2027-01-01T06:13:29.485Z"
     },
     {
       "id": "sok__balparmak-yayla-ve-ova-cicek-bali-850-g__1218",
@@ -5385,7 +5334,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/balparmak-yayla-ve-ova-cicek-bali-850-g-p-1218",
       "category": "Bal",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.239Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__superfresh-nacho-kroket-250-g__889414",
@@ -5402,7 +5351,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/superfresh-nacho-kroket-250-g-p-889414",
       "category": "Dondurulmuş Hamur İşleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.530Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__anadolu-mutfagi-cin-misir-500-g__3559",
@@ -5419,7 +5368,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/anadolu-mutfagi-cin-misir-500-g-p-3559",
       "category": "Bakliyat",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.530Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__calve-ranch-sos-245-g__7235",
@@ -5436,7 +5385,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/calve-ranch-sos-245-g-p-7235",
       "category": "Soslar",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__calve-cheddar-sos-240-g__1244",
@@ -5453,7 +5402,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/calve-cheddar-sos-240-g-p-1244",
       "category": "Soslar",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__kozlenmis-patlican-bizim-vatan-510-g__5700",
@@ -5470,7 +5419,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/kozlenmis-patlican-bizim-vatan-510-g-p-5700",
       "category": "Hazır Yemek-Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__kozlenmis-biber-bizim-vatan-680-g__4773",
@@ -5487,7 +5436,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/kozlenmis-biber-bizim-vatan-680-g-p-4773",
       "category": "Hazır Yemek-Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__tat-acili-ketcap-390-g__7894",
@@ -5504,7 +5453,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/tat-acili-ketcap-390-g-p-7894",
       "category": "Ketçap-Mayonez-Hardal",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__tat-ketcap-390-g__4960",
@@ -5521,7 +5470,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/tat-ketcap-390-g-p-4960",
       "category": "Ketçap-Mayonez-Hardal",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__tat-mayonez-330-g__7895",
@@ -5538,7 +5487,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/tat-mayonez-330-g-p-7895",
       "category": "Ketçap-Mayonez-Hardal",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__tat-hardal-230-g__8314",
@@ -5555,7 +5504,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/tat-hardal-230-g-p-8314",
       "category": "Ketçap-Mayonez-Hardal",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:43.770Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__dr-oetker-kakao-glazurlu-cupcake-378-g__888115",
@@ -5572,7 +5521,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/dr-oetker-kakao-glazurlu-cupcake-378-g-p-888115",
       "category": "Hamur ve Pasta Malzemeleri",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:44.036Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__kornison-tursusu-bizim-vatan-670-g__1585",
@@ -5589,7 +5538,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/kornison-tursusu-bizim-vatan-670-g-p-1585",
       "category": "Turşu",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.036Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__funchos-patates-cipsi-kese-kagidi-250-g__892321",
@@ -5606,7 +5555,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/funchos-patates-cipsi-kese-kagidi-250-g-p-892321",
       "category": "Cips",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:44.036Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__funchos-patates-cipsi-kese-kagidi-250-gr__885207",
@@ -5623,7 +5572,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/funchos-patates-cipsi-kese-kagidi-250-gr-p-885207",
       "category": "Cips",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:44.036Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__cerezos-aci-baharat-cesnili-kulah-misir-cerez-90-g__885208",
@@ -5640,7 +5589,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/cerezos-aci-baharat-cesnili-kulah-misir-cerez-90-g-p-885208",
       "category": "Cips",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.036Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__cerezos-peynir-aromali-kulah-misir-cerezi-90-g__885328",
@@ -5657,7 +5606,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/cerezos-peynir-aromali-kulah-misir-cerezi-90-g-p-885328",
       "category": "Cips",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.036Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__amigo-siyah-tuzsuz-ay-cekirdegi-400-g__2702",
@@ -5674,7 +5623,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/amigo-siyah-tuzsuz-ay-cekirdegi-400-g-p-2702",
       "category": "Kuruyemiş",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.285Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__amigo-siyah-tuzlu-ay-cekirdegi-400-g__2792",
@@ -5691,7 +5640,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/amigo-siyah-tuzlu-ay-cekirdegi-400-g-p-2792",
       "category": "Kuruyemiş",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.285Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__amigo-tuzsuz-siyah-cekirdek-1-kg__1704",
@@ -5708,7 +5657,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/amigo-tuzsuz-siyah-cekirdek-1-kg-p-1704",
       "category": "Kuruyemiş",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.285Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__amigo-tuzlu-siyah-cekirdek-1-kg__1889",
@@ -5725,7 +5674,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/amigo-tuzlu-siyah-cekirdek-1-kg-p-1889",
       "category": "Kuruyemiş",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.285Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__anadolu-mutfagi-baldo-pirinc-2500-g__7038",
@@ -5742,7 +5691,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/anadolu-mutfagi-baldo-pirinc-2500-g-p-7038",
       "category": "Pirinç ve Bulgur",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.530Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__superfresh-manti-400-g__3569",
@@ -5759,7 +5708,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/superfresh-manti-400-g-p-3569",
       "category": "Dondurulmuş Hamur İşleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.530Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__amigo-tuzlu-fistik-200-g__7199",
@@ -5776,7 +5725,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/amigo-tuzlu-fistik-200-g-p-7199",
       "category": "Kuruyemiş",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.285Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__amigo-kabak-cekirdegi-200-g__8519",
@@ -5793,7 +5742,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/amigo-kabak-cekirdegi-200-g-p-8519",
       "category": "Kuruyemiş",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:44.285Z"
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
     },
     {
       "id": "sok__cumhuriyet-dana-parmak-sucuk-300-g__9502",
@@ -5810,7 +5759,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/cumhuriyet-dana-parmak-sucuk-300-g-p-9502",
       "category": "Sucuk",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:42.945Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__bizim-bitkisel-yagli-kremsos-20-yagli-200-ml__722372",
@@ -5827,7 +5776,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/bizim-bitkisel-yagli-kremsos-20-yagli-200-ml-p-722372",
       "category": "Kaymak ve Krema",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:43.239Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__lipton-matcha-classic-12-g__900095",
@@ -5844,7 +5793,7 @@
       "sourceUrl": "https://www.sokmarket.com.tr/lipton-matcha-classic-12-g-p-900095",
       "category": "Çay",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.239Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
     },
     {
       "id": "sok__super-fresh-milfoy-hamuru-1-kg__3530",
@@ -5861,7 +5810,636 @@
       "sourceUrl": "https://www.sokmarket.com.tr/super-fresh-milfoy-hamuru-1-kg-p-3530",
       "category": "Dondurulmuş Hamur İşleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:43.530Z"
+      "scrapedAt": "2027-01-01T06:13:30.362Z"
+    },
+    {
+      "id": "sok__karmen-hindistan-cevizi-toplari-bademli-150-g__8794",
+      "brand": "sok",
+      "title": "Karmen Hindistan Cevizi Topları Bademli 150 g",
+      "discountPercent": 16,
+      "price": 75,
+      "originalPrice": 89,
+      "priceText": "₺75,00 (eski: ₺89,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/31a97d27-e0f9-4f6d-be62-44715f83448b.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/karmen-hindistan-cevizi-toplari-bademli-150-g-p-8794",
+      "category": "Gofret",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
+    },
+    {
+      "id": "sok__ulker-hanimeller-frambuazli-tart-kurabiye-108-g__881400",
+      "brand": "sok",
+      "title": "Ülker Hanımeller Frambuazlı Tart Kurabiye 108 g",
+      "discountPercent": 10,
+      "price": 44.95,
+      "originalPrice": 50,
+      "priceText": "₺44,95 (eski: ₺50,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/c50d86bb-7637-4c51-8071-df9563650f44.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/ulker-hanimeller-frambuazli-tart-kurabiye-108-g-p-881400",
+      "category": "Bisküvi",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
+    },
+    {
+      "id": "sok__ulker-kremali-rondo-muzlu-4-lu-244-g__2937",
+      "brand": "sok",
+      "title": "Ülker Kremalı Rondo Muzlu 4'lü 244 g",
+      "discountPercent": 24,
+      "price": 49.9,
+      "originalPrice": 66,
+      "priceText": "₺49,90 (eski: ₺66,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/3bca382d-3549-430b-a1a8-0bab3b4c2694.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/ulker-kremali-rondo-muzlu-4-lu-244-g-p-2937",
+      "category": "Bisküvi",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:30.650Z"
+    },
+    {
+      "id": "sok__ulker-kremali-kakaolu-biskuvi-4-lu-244-g__2930",
+      "brand": "sok",
+      "title": "Ülker Kremalı Kakaolu Bisküvi 4'lü 244 g",
+      "discountPercent": 24,
+      "price": 49.9,
+      "originalPrice": 66,
+      "priceText": "₺49,90 (eski: ₺66,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/f36c3973-5f57-4b96-a876-df98cc9b575e.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/ulker-kremali-kakaolu-biskuvi-4-lu-244-g-p-2930",
+      "category": "Bisküvi",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__ulker-dankek-rulo-pasta-muzlu-235-g__8923",
+      "brand": "sok",
+      "title": "Ülker Dankek Rulo Pasta Muzlu 235 g",
+      "discountPercent": 29,
+      "price": 59.95,
+      "originalPrice": 85,
+      "priceText": "₺59,95 (eski: ₺85,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/84834164-6343-4eef-8bf1-d8193d68cffb.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/ulker-dankek-rulo-pasta-muzlu-235-g-p-8923",
+      "category": "Kek",
+      "categoryGroup": "diger",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__ulker-dankek-rulo-pasta-cilekli-235-g__6431",
+      "brand": "sok",
+      "title": "Ülker Dankek Rulo Pasta Çilekli 235 g",
+      "discountPercent": 29,
+      "price": 59.95,
+      "originalPrice": 85,
+      "priceText": "₺59,95 (eski: ₺85,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/08c8dde1-6201-4344-aff8-0bbf68672e7d.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/ulker-dankek-rulo-pasta-cilekli-235-g-p-6431",
+      "category": "Kek",
+      "categoryGroup": "diger",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__ulker-dankek-rulo-pasta-cikolatali-235-g__468",
+      "brand": "sok",
+      "title": "Ülker Dankek Rulo Pasta Çikolatalı 235 g",
+      "discountPercent": 29,
+      "price": 59.95,
+      "originalPrice": 85,
+      "priceText": "₺59,95 (eski: ₺85,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/8e1773d1-4569-4b62-a95a-85d8f91b9cab.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/ulker-dankek-rulo-pasta-cikolatali-235-g-p-468",
+      "category": "Kek",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__coca-cola-kutu-500-ml__598674",
+      "brand": "sok",
+      "title": "Coca-Cola Kutu 500 ml",
+      "discountPercent": 17,
+      "price": 49.9,
+      "originalPrice": 60,
+      "priceText": "₺49,90 (eski: ₺60,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/50781d73-686b-4a66-b741-0ba6eb15f984.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/coca-cola-kutu-500-ml-p-598674",
+      "category": "Kola",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__karaca-hatir-turk-kahvesi-100-g__127558",
+      "brand": "sok",
+      "title": "Karaca Hatır Türk Kahvesi 100 g",
+      "discountPercent": 20,
+      "price": 79.9,
+      "originalPrice": 99.9,
+      "priceText": "₺79,90 (eski: ₺99,90)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d6a95348-dfad-4afd-8236-4d7e6595b250.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/karaca-hatir-turk-kahvesi-100-g-p-127558",
+      "category": "Kahve",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__doganay-salgam-suyu-acili-2-l__135175",
+      "brand": "sok",
+      "title": "Doğanay Şalgam Suyu Acılı 2 L",
+      "discountPercent": 24,
+      "price": 74.9,
+      "originalPrice": 99,
+      "priceText": "₺74,90 (eski: ₺99,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/b2fc7c7e-47ca-4990-be6e-2ce170a89081.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/doganay-salgam-suyu-acili-2-l-p-135175",
+      "category": "Limonata, Şalgam ve Şerbet",
+      "categoryGroup": "diger",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__nescafe-xpress-cafe-choco-250-ml__8532",
+      "brand": "sok",
+      "title": "Nescafe Xpress Cafe Choco 250 ml",
+      "discountPercent": 8,
+      "price": 59.9,
+      "originalPrice": 64.9,
+      "priceText": "₺59,90 (eski: ₺64,90)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/50d57914-df52-4508-bd06-dc757a505f8f.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/nescafe-xpress-cafe-choco-250-ml-p-8532",
+      "category": "Soğuk Kahve",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__nescafe-xpress-original-250-ml__5184",
+      "brand": "sok",
+      "title": "Nescafe Xpress Original 250 ml",
+      "discountPercent": 8,
+      "price": 59.9,
+      "originalPrice": 64.9,
+      "priceText": "₺59,90 (eski: ₺64,90)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/dd4c908b-7df1-4e14-b8e1-c6fcfe3adf58.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/nescafe-xpress-original-250-ml-p-5184",
+      "category": "Soğuk Kahve",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:30.875Z"
+    },
+    {
+      "id": "sok__nescafe-xpress-vanilya-250-ml__3281",
+      "brand": "sok",
+      "title": "Nescafe Xpress Vanilya 250 ml",
+      "discountPercent": 8,
+      "price": 59.9,
+      "originalPrice": 64.9,
+      "priceText": "₺59,90 (eski: ₺64,90)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/345a75d1-bd4d-4d57-a8b2-c3a98b0d9ea2.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/nescafe-xpress-vanilya-250-ml-p-3281",
+      "category": "Soğuk Kahve",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:31.098Z"
+    },
+    {
+      "id": "sok__chupa-chups-dus-jeli-cesitleri__874785",
+      "brand": "sok",
+      "title": "Chupa Chups Duş Jeli Çeşitleri",
+      "discountPercent": 41,
+      "price": 129,
+      "originalPrice": 219,
+      "priceText": "₺129,00 (eski: ₺219,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/f6d47bb0-82d8-4abe-8b2b-854c29efbb0a.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/chupa-chups-dus-jeli-cesitleri-p-874785",
+      "category": "Banyo ve Sabun",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__chupa-chups-lip-balm-cesitleri__875702",
+      "brand": "sok",
+      "title": "Chupa Chups Lip Balm Çeşitleri",
+      "discountPercent": 41,
+      "price": 99,
+      "originalPrice": 169,
+      "priceText": "₺99,00 (eski: ₺169,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/5ec7a58f-144b-4c52-98f0-01f0b77d3a06.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/chupa-chups-lip-balm-cesitleri-p-875702",
+      "category": "Yüz, Vücut, El Bakım ve Krem",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__mon-amour-anahtarlikli-lip-palm-cesitleri__881398",
+      "brand": "sok",
+      "title": "Mon Amour Anahtarlıklı Lip Palm Çeşitleri",
+      "discountPercent": 43,
+      "price": 229,
+      "originalPrice": 399,
+      "priceText": "₺229,00 (eski: ₺399,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/eafd1911-1f03-4c68-86a9-62e844b92538.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/mon-amour-anahtarlikli-lip-palm-cesitleri-p-881398",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__flormar-carefull-volume-mascara__880468",
+      "brand": "sok",
+      "title": "Flormar Carefull Volume Mascara",
+      "discountPercent": 45,
+      "price": 349,
+      "originalPrice": 639,
+      "priceText": "₺349,00 (eski: ₺639,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/9163fabd-9e5b-4c2e-af4c-fe9f826a0dcb.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/flormar-carefull-volume-mascara-p-880468",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__flormar-bb-krem-03-light__719586",
+      "brand": "sok",
+      "title": "Flormar Bb Krem 03 Light",
+      "discountPercent": 46,
+      "price": 299,
+      "originalPrice": 549,
+      "priceText": "₺299,00 (eski: ₺549,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/e1c27e96-ba19-43b2-adac-81014cf9e573.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/flormar-bb-krem-03-light-p-719586",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__flormar-bb-krem-01-fair__718659",
+      "brand": "sok",
+      "title": "Flormar Bb Krem 01 Fair",
+      "discountPercent": 46,
+      "price": 299,
+      "originalPrice": 549,
+      "priceText": "₺299,00 (eski: ₺549,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/3f5ad729-f1ab-417b-a206-53928f70d2af.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/flormar-bb-krem-01-fair-p-718659",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__flormar-concealar-20-fair__718658",
+      "brand": "sok",
+      "title": "Flormar Concealar 20 Fair",
+      "discountPercent": 46,
+      "price": 299,
+      "originalPrice": 549,
+      "priceText": "₺299,00 (eski: ₺549,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/c1bcf808-d0f7-40bf-b0ce-9c53c2f4bb77.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/flormar-concealar-20-fair-p-718658",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__flormar-concealar-30-light__719583",
+      "brand": "sok",
+      "title": "Flormar Concealar 30 Light",
+      "discountPercent": 46,
+      "price": 299,
+      "originalPrice": 549,
+      "priceText": "₺299,00 (eski: ₺549,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/bc84ead6-fbac-44b8-a008-6a38bd65d13e.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/flormar-concealar-30-light-p-719583",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__mon-amour-super-size-mascara__3454",
+      "brand": "sok",
+      "title": "Mon Amour Super Size Mascara",
+      "discountPercent": 42,
+      "price": 139,
+      "originalPrice": 239,
+      "priceText": "₺139,00 (eski: ₺239,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/dd3c3948-5e95-4ab9-939a-70c29620659d.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/mon-amour-super-size-mascara-p-3454",
+      "category": "Makyaj",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__elidor-7-24-bakim-kremi-belirgin-bukleler-240-ml__301415",
+      "brand": "sok",
+      "title": "Elidor 7/24 Bakım Kremi Belirgin Bukleler 240 Ml",
+      "discountPercent": 47,
+      "price": 149,
+      "originalPrice": 279,
+      "priceText": "₺149,00 (eski: ₺279,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/674f1436-9196-4e8f-b631-33464d573cc1.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/elidor-7-24-bakim-kremi-belirgin-bukleler-240-ml-p-301415",
+      "category": "Saç Şekillendirici",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__caldion-men-deodorant-avantaj-paketi-2-150-ml__659071",
+      "brand": "sok",
+      "title": "Caldion Men Deodorant Avantaj Paketi 2*150 Ml",
+      "discountPercent": 33,
+      "price": 249,
+      "originalPrice": 369,
+      "priceText": "₺249,00 (eski: ₺369,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/289a46fb-101c-4623-9387-bd4f92a84ec3.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/caldion-men-deodorant-avantaj-paketi-2-150-ml-p-659071",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__jagler-deodorant-avantaj-paketi-2-150-ml__406004",
+      "brand": "sok",
+      "title": "Jagler Deodorant Avantaj Paketi 2*150 Ml",
+      "discountPercent": 33,
+      "price": 249,
+      "originalPrice": 369,
+      "priceText": "₺249,00 (eski: ₺369,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/b705eaf1-bd8a-4edc-96d6-3648983db094.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/jagler-deodorant-avantaj-paketi-2-150-ml-p-406004",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__caldion-deodorant-avantaj-paketi-2-150-ml__405093",
+      "brand": "sok",
+      "title": "Caldion Deodorant Avantaj Paketi 2*150 Ml",
+      "discountPercent": 33,
+      "price": 249,
+      "originalPrice": 369,
+      "priceText": "₺249,00 (eski: ₺369,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/de373f0d-3137-48ad-9171-350974ef1bfb.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/caldion-deodorant-avantaj-paketi-2-150-ml-p-405093",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__adam-selection-parfum-100-ml__881380",
+      "brand": "sok",
+      "title": "Adam Selection Parfüm 100 Ml",
+      "discountPercent": 40,
+      "price": 299,
+      "originalPrice": 499,
+      "priceText": "₺299,00 (eski: ₺499,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/564b0ab9-3e16-4517-808d-6dc56ecc8195.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/adam-selection-parfum-100-ml-p-881380",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__by-loris-vip-men-parfum-100-ml__874666",
+      "brand": "sok",
+      "title": "By Loris Vip Men Parfüm 100 Ml",
+      "discountPercent": 33,
+      "price": 269,
+      "originalPrice": 399,
+      "priceText": "₺269,00 (eski: ₺399,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/16cc5be7-f2ca-42f5-abf3-d3ce47dc8241.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/by-loris-vip-men-parfum-100-ml-p-874666",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__by-loris-giza-kadin-parfum-70-ml__874797",
+      "brand": "sok",
+      "title": "By Loris Gıza Kadın Parfüm 70 Ml",
+      "discountPercent": 33,
+      "price": 269,
+      "originalPrice": 399,
+      "priceText": "₺269,00 (eski: ₺399,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/153a35cf-8438-456a-adf1-fb2adabdde80.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/by-loris-giza-kadin-parfum-70-ml-p-874797",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__jagler-edt-50-ml-deodorant-kofre-100-ml__4931",
+      "brand": "sok",
+      "title": "Jagler Edt 50 ml + Deodorant Kofre 100 ml",
+      "discountPercent": 35,
+      "price": 359,
+      "originalPrice": 549,
+      "priceText": "₺359,00 (eski: ₺549,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/c451f153-c756-45d7-a876-049a93314226.png",
+      "sourceUrl": "https://www.sokmarket.com.tr/jagler-edt-50-ml-deodorant-kofre-100-ml-p-4931",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__by-loris-vanilla-bloom-body-mist-250-ml__877678",
+      "brand": "sok",
+      "title": "By Loris Vanilla Bloom Body Mist 250 Ml",
+      "discountPercent": 33,
+      "price": 199,
+      "originalPrice": 299,
+      "priceText": "₺199,00 (eski: ₺299,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/42137c0b-181d-49cc-abbf-ff83984b2ab7.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/by-loris-vanilla-bloom-body-mist-250-ml-p-877678",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__by-loris-peony-veil-body-mist-250-ml__878601",
+      "brand": "sok",
+      "title": "By Loris Peony Veil Body Mist 250 Ml",
+      "discountPercent": 33,
+      "price": 199,
+      "originalPrice": 299,
+      "priceText": "₺199,00 (eski: ₺299,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/41446f98-346c-40fb-8e19-c84b40218026.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/by-loris-peony-veil-body-mist-250-ml-p-878601",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.099Z"
+    },
+    {
+      "id": "sok__by-loris-orchid-dream-body-mist-250-ml__877554",
+      "brand": "sok",
+      "title": "By Loris Orchid Dream Body Mist 250 Ml",
+      "discountPercent": 33,
+      "price": 199,
+      "originalPrice": 299,
+      "priceText": "₺199,00 (eski: ₺299,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d4705b26-7ebe-43b8-82ca-1e88db36f236.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/by-loris-orchid-dream-body-mist-250-ml-p-877554",
+      "category": "Deodorant ve Parfüm",
+      "categoryGroup": "kozmetik",
+      "scrapedAt": "2027-01-01T06:13:31.336Z"
+    },
+    {
+      "id": "sok__rotar-max-prezervatif-20-li__883361",
+      "brand": "sok",
+      "title": "Rötar Max Prezervatif 20'li",
+      "discountPercent": 31,
+      "price": 359,
+      "originalPrice": 519,
+      "priceText": "₺359,00 (eski: ₺519,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/6ed847d7-d622-4015-ad58-ce04c10af3f2.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/rotar-max-prezervatif-20-li-p-883361",
+      "category": "Sağlık Ürünleri",
+      "categoryGroup": "diger",
+      "scrapedAt": "2027-01-01T06:13:31.336Z"
+    },
+    {
+      "id": "sok__bebelac-3-devam-sutu-9-12-ay-400-g__3443",
+      "brand": "sok",
+      "title": "Bebelac 3 Devam Sütü 9-12 Ay 400 g",
+      "discountPercent": 20,
+      "price": 359,
+      "originalPrice": 449,
+      "priceText": "₺359,00 (eski: ₺449,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/2970c8d3-12ef-453f-a52d-a05b17e4381d.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/bebelac-3-devam-sutu-9-12-ay-400-g-p-3443",
+      "category": "Bebek Mama",
+      "categoryGroup": "bebek",
+      "scrapedAt": "2027-01-01T06:13:31.336Z"
+    },
+    {
+      "id": "sok__bebelac-2-devam-sutu-6-9-ay-400-g__4262",
+      "brand": "sok",
+      "title": "Bebelac 2 Devam Sütü 6-9 Ay 400 g",
+      "discountPercent": 20,
+      "price": 359,
+      "originalPrice": 449,
+      "priceText": "₺359,00 (eski: ₺449,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/bceadf5b-1ed2-4843-91bc-8070a30e46d0.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/bebelac-2-devam-sutu-6-9-ay-400-g-p-4262",
+      "category": "Bebek Mama",
+      "categoryGroup": "bebek",
+      "scrapedAt": "2027-01-01T06:13:31.336Z"
+    },
+    {
+      "id": "sok__bebelac-4-devam-sutu-1-yas-400-g__4265",
+      "brand": "sok",
+      "title": "Bebelac 4 Devam Sütü +1 Yaş 400 g",
+      "discountPercent": 20,
+      "price": 359,
+      "originalPrice": 449,
+      "priceText": "₺359,00 (eski: ₺449,00)",
+      "startDate": null,
+      "endDate": null,
+      "dateConfidence": "unknown",
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/1ff0c365-c3fb-47c0-98de-291cd2069163.jpg",
+      "sourceUrl": "https://www.sokmarket.com.tr/bebelac-4-devam-sutu-1-yas-400-g-p-4265",
+      "category": "Bebek Mama",
+      "categoryGroup": "bebek",
+      "scrapedAt": "2027-01-01T06:13:31.336Z"
     },
     {
       "id": "macrocenter__primavera-cheddar-peyniri-150g__10404405",
@@ -5878,7 +6456,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/primavera-cheddar-peyniri-150g-p-9ec235",
       "category": "Dünya Peynirleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__primavera-tam-yagli-karabiberli-fume-peyniri-150g__10404410",
@@ -5895,7 +6473,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/primavera-tam-yagli-karabiberli-fume-peyniri-150g-p-9ec23a",
       "category": "Dünya Peynirleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__jif-creamy-pea-nut-butter-fistik-ezmesi-454-g__07155758",
@@ -5912,7 +6490,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/jif-creamy-pea-nut-butter-fistik-ezmesi-454-g-p-6d302e",
       "category": "Fıstık Ezmesi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.268Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-yesil-125-g__36060869",
@@ -5929,7 +6507,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-yesil-125-g-p-2263ec5",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__mayi-ogutulmus-sofra-tuzu-iyotlu-600-g__06023592",
@@ -5946,7 +6524,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-ogutulmus-sofra-tuzu-iyotlu-600-g-p-5be9a8",
       "category": "Tuz",
       "categoryGroup": "elektronik",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__mayi-sofrada-ogutme-tuzu-500-g__06023590",
@@ -5963,7 +6541,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-sofrada-ogutme-tuzu-500-g-p-5be9a6",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__primavera-tam-yagli-kimyonlu-gouda-peyniri-150-g__10404414",
@@ -5980,7 +6558,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/primavera-tam-yagli-kimyonlu-gouda-peyniri-150-g-p-9ec23e",
       "category": "Dünya Peynirleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-mavi-125-g__36060873",
@@ -5997,7 +6575,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-mavi-125-g-p-2263ec9",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.685Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__mr-delicious-tutsulenmis-sili-biberli-deniz-tuzu-120-g__06021208",
@@ -6014,7 +6592,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-tutsulenmis-sili-biberli-deniz-tuzu-120-g-p-5be058",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.268Z"
     },
     {
       "id": "macrocenter__lindt-tour-assorted-naps-red-cesitli-cikolata-350-g__07031682",
@@ -6031,7 +6609,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/lindt-tour-assorted-naps-red-cesitli-cikolata-350-g-p-6b4b82",
       "category": "İkramlık, Hediye Çikolata",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.685Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__mr-delicious-yaban-mersini-sosu-200-g__16400048",
@@ -6048,7 +6626,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-yaban-mersini-sosu-200-g-p-fa3eb0",
       "category": "Lezzetlendirici Sos",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__mr-delicious-balli-barbeku-sos-280-g__16400046",
@@ -6065,7 +6643,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-balli-barbeku-sos-280-g-p-fa3eae",
       "category": "Barbekü Sos",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__mr-delicious-fermente-aci-sos-260-g__16400045",
@@ -6082,7 +6660,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-fermente-aci-sos-260-g-p-fa3ead",
       "category": "Acı Sos",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__lindt-tour-assorted-naps-box-cesitli-cikolata-185-g__07031681",
@@ -6099,7 +6677,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/lindt-tour-assorted-naps-box-cesitli-cikolata-185-g-p-6b4b81",
       "category": "İkramlık, Hediye Çikolata",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__werthers-kremali-ve-karamelli-patlamis-misir-140-g__05080280",
@@ -6116,7 +6694,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/werthers-kremali-ve-karamelli-patlamis-misir-140-g-p-4d84d8",
       "category": "Patlamış Mısır",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__mayi-sarimsakli-tuz-90-g__06020019",
@@ -6133,7 +6711,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-sarimsakli-tuz-90-g-p-5bdbb3",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__mayi-sofrada-ogutme-tuzu-degirmen-110-g__06023589",
@@ -6150,7 +6728,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-sofrada-ogutme-tuzu-degirmen-110-g-p-5be9a5",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.685Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__mr-delicious-truf-mantarli-siyah-sarimsakli-aci-sos-255-g__16400631",
@@ -6167,7 +6745,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-truf-mantarli-siyah-sarimsakli-aci-sos-255-g-p-fa40f7",
       "category": "Acı Sos",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__mr-delicious-barbeku-aci-sos-260-g__16400044",
@@ -6184,7 +6762,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-barbeku-aci-sos-260-g-p-fa3eac",
       "category": "Acı Sos",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.685Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__superfresh-ince-citir-patates-1-kg__17011048",
@@ -6201,7 +6779,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/superfresh-ince-citir-patates-1-kg-p-1039168",
       "category": "Donuk Patates",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__superfresh-jumbo-patates-1-kg__17014697",
@@ -6218,7 +6796,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/superfresh-jumbo-patates-1-kg-p-1039fa9",
       "category": "Donuk Patates",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.268Z"
     },
     {
       "id": "macrocenter__dulce-de-leche-sut-karameli-230-g__11017445",
@@ -6235,7 +6813,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/dulce-de-leche-sut-karameli-230-g-p-a81ce5",
       "category": "Reçel",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__childgen-kinetik-kum-kova-500-g__36031083",
@@ -6252,7 +6830,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-kinetik-kum-kova-500-g-p-225ca6b",
       "category": "Kinetik Kum",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__yumos-sprey-lotus-2-adet-x-450-ml__31500769",
@@ -6269,7 +6847,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-sprey-lotus-2-adet-x-450-ml-p-1e0a9e1",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__skip-hop-zoo-sirt-cantasi-kelebek__37300480",
@@ -6286,7 +6864,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/skip-hop-zoo-sirt-cantasi-kelebek-p-2392900",
       "category": "Okul Çantası",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__dulce-de-leche-hindistan-cevizli-sut-karameli-230g__11010171",
@@ -6303,7 +6881,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/dulce-de-leche-hindistan-cevizli-sut-karameli-230g-p-a8007b",
       "category": "Reçel",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__superfresh-elma-dilim-patates-1-kg__17011046",
@@ -6320,7 +6898,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/superfresh-elma-dilim-patates-1-kg-p-1039166",
       "category": "Donuk Patates",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__superfresh-parmak-patates-1-kg__17011040",
@@ -6337,7 +6915,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/superfresh-parmak-patates-1-kg-p-1039160",
       "category": "Donuk Patates",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.268Z"
     },
     {
       "id": "macrocenter__superfresh-pizza-artizan-pepperoni-445-g__17556243",
@@ -6354,7 +6932,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/superfresh-pizza-artizan-pepperoni-445-g-p-10be313",
       "category": "Hazır Pizza",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__ananas-kurusu-kg__08080201",
@@ -6371,7 +6949,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/ananas-kurusu-kg-p-7b4b49",
       "category": "Diğer Kuru Meyveler",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__mr-delicious-fume-deniz-tuzu-190-g__06020029",
@@ -6388,7 +6966,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-fume-deniz-tuzu-190-g-p-5bdbbd",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.268Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-glitter-mavi-125-g__36060881",
@@ -6405,7 +6983,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-glitter-mavi-125-g-p-2263ed1",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__tulliana-premium-poliflorali-suzme-cicek-bali-450-g__07078012",
@@ -6422,7 +7000,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/tulliana-premium-poliflorali-suzme-cicek-bali-450-g-p-6c007c",
       "category": "Çiçek Balı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__mayi-artisan-truflu-sivi-tuz-150-ml__06023621",
@@ -6439,7 +7017,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-artisan-truflu-sivi-tuz-150-ml-p-5be9c5",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__mayi-yaprak-tuz-100-g__06021211",
@@ -6456,7 +7034,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-yaprak-tuz-100-g-p-5be05b",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__superfresh-peynir-zeytin-kuru-domates-artizan-tost-185-g__17801494",
@@ -6473,7 +7051,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/superfresh-peynir-zeytin-kuru-domates-artizan-tost-185-g-p-10fa116",
       "category": "Donuk Fırın Ürünleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__primavera-tam-yagli-sade-fume-peyniri-150-g__10404408",
@@ -6490,7 +7068,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/primavera-tam-yagli-sade-fume-peyniri-150-g-p-9ec238",
       "category": "Dünya Peynirleri",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__hindistan-cevizi-kurusu-kg__08080202",
@@ -6507,7 +7085,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/hindistan-cevizi-kurusu-kg-p-7b4b4a",
       "category": "Diğer Kuru Meyveler",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__happy-roots-balkabag-aycekirdekli-glutensiz-musli-160-g__05095431",
@@ -6524,7 +7102,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/happy-roots-balkabag-aycekirdekli-glutensiz-musli-160-g-p-4dc007",
       "category": "Müsli",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__gaia-pearls-yesil-milas-memecik-zeytinyagi-250-ml__04130273",
@@ -6541,7 +7119,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/gaia-pearls-yesil-milas-memecik-zeytinyagi-250-ml-p-3f05e1",
       "category": "Özel Üretim Zeytinyağları",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-kirmizi-125-g__36060874",
@@ -6558,7 +7136,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-kirmizi-125-g-p-2263eca",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__cevizli-cig-kofte-kg__56010507",
@@ -6575,7 +7153,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/cevizli-cig-kofte-kg-p-356a70b",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__beypazari-yaprak-sarma-kg__56010711",
@@ -6592,7 +7170,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/beypazari-yaprak-sarma-kg-p-356a7d7",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__nar-eksili-ve-cevizli-kisir-kg__56010365",
@@ -6609,7 +7187,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/nar-eksili-ve-cevizli-kisir-kg-p-356a67d",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__amerikan-salata-kg__56010129",
@@ -6626,7 +7204,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/amerikan-salata-kg-p-356a591",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__homemade-korili-yogurtlu-havuc-kg__56010287",
@@ -6643,7 +7221,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/homemade-korili-yogurtlu-havuc-kg-p-356a62f",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__homemade-kuru-dolma-kg__56010108",
@@ -6660,7 +7238,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/homemade-kuru-dolma-kg-p-356a57c",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__kuru-domates-ve-kisnisli-cerkez-tavugu-kg__56010079",
@@ -6677,7 +7255,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/kuru-domates-ve-kisnisli-cerkez-tavugu-kg-p-356a55f",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__yogurtlu-patlican-kg__56010092",
@@ -6694,7 +7272,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yogurtlu-patlican-kg-p-356a56c",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__narli-firik-tabule-kg__56010038",
@@ -6711,7 +7289,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/narli-firik-tabule-kg-p-356a536",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.815Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__erzincan-tulum-peynirli-bugday-salata-kg__56010282",
@@ -6728,7 +7306,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/erzincan-tulum-peynirli-bugday-salata-kg-p-356a62a",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:36.839Z"
     },
     {
       "id": "macrocenter__yogurtlu-cevizli-kabak-salata-kg__56010039",
@@ -6745,7 +7323,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yogurtlu-cevizli-kabak-salata-kg-p-356a537",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__arnavut-cigeri-kg__56010489",
@@ -6762,7 +7340,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/arnavut-cigeri-kg-p-356a6f9",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__ezine-peynirli-haydari-kg__56010134",
@@ -6779,7 +7357,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/ezine-peynirli-haydari-kg-p-356a596",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__bol-ceviz-ve-ezine-peynirli-acuka-kg__56011187",
@@ -6796,7 +7374,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/bol-ceviz-ve-ezine-peynirli-acuka-kg-p-356a9b3",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__acili-ezme-kg__56010084",
@@ -6813,7 +7391,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/acili-ezme-kg-p-356a564",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:48.816Z"
+      "scrapedAt": "2027-01-01T06:13:36.839Z"
     },
     {
       "id": "macrocenter__otlu-patates-salata-kg__56010071",
@@ -6830,7 +7408,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/otlu-patates-salata-kg-p-356a557",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.017Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__atom-kg__56010518",
@@ -6847,7 +7425,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/atom-kg-p-356a716",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.017Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__sebzeli-borulce-piyazi-kg__56010037",
@@ -6864,7 +7442,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/sebzeli-borulce-piyazi-kg-p-356a535",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__kadinbudu-kofte-kg__56010178",
@@ -6881,7 +7459,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/kadinbudu-kofte-kg-p-356a5c2",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:36.838Z"
     },
     {
       "id": "macrocenter__peynir-dolgulu-kiraz-biber-tursusu-kg__56010497",
@@ -6898,7 +7476,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/peynir-dolgulu-kiraz-biber-tursusu-kg-p-356a701",
       "category": "Dolgulu Turşular",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__homemade-kabak-cekirdekli-ispanak-borani-kg__56011523",
@@ -6915,7 +7493,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/homemade-kabak-cekirdekli-ispanak-borani-kg-p-356ab03",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__firinlanmis-patates-kg__56010147",
@@ -6932,7 +7510,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/firinlanmis-patates-kg-p-356a5a3",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__ekmek-kadayifi-kg__56010096",
@@ -6949,7 +7527,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/ekmek-kadayifi-kg-p-356a570",
       "category": "Şerbetli Tatlılar",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.018Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__jalapeno-biber-dolgulu-kg__56010496",
@@ -6966,7 +7544,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/jalapeno-biber-dolgulu-kg-p-356a700",
       "category": "Dolgulu Turşular",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.268Z"
     },
     {
       "id": "macrocenter__saksuka-kg__56010094",
@@ -6983,7 +7561,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/saksuka-kg-p-356a56e",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.071Z"
     },
     {
       "id": "macrocenter__cemen-s-el-yapimi-kayseri-mantisi-kg__56011160",
@@ -7000,7 +7578,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/cemens-el-yapimi-kayseri-mantisi-kg-p-356a998",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__yogurtlu-pazi-sapi-kg__56010901",
@@ -7017,7 +7595,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yogurtlu-pazi-sapi-kg-p-356a895",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__sotelenmis-mevsim-sebzeleri-kg__56010146",
@@ -7034,7 +7612,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/sotelenmis-mevsim-sebzeleri-kg-p-356a5a2",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.199Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__kuru-domatesli-biberiyeli-nohut-salata-kg__56010073",
@@ -7051,7 +7629,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/kuru-domatesli-biberiyeli-nohut-salata-kg-p-356a559",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__homemade-karidesli-gyoza-230-g__56011545",
@@ -7068,7 +7646,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/homemade-karidesli-gyoza-230-g-p-356ab19",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__homemade-sebzeli-vegan-gyoza-230-g__56011542",
@@ -7085,7 +7663,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/homemade-sebzeli-vegan-gyoza-230-g-p-356ab16",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__homemade-gul-manti-400-g__56011513",
@@ -7102,7 +7680,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/homemade-gul-manti-400-g-p-356aaf9",
       "category": "Mantı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.684Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__marine-kurutulmus-domates-kg__56010493",
@@ -7119,7 +7697,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/marine-kurutulmus-domates-kg-p-356a6fd",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.685Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__dereotlu-yogurtlu-kozlenmis-biber-kg__56010348",
@@ -7136,7 +7714,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/dereotlu-yogurtlu-kozlenmis-biber-kg-p-356a66c",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-sari-125-g__36060877",
@@ -7153,7 +7731,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-sari-125-g-p-2263ecd",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__talya-hint-yagi-50-ml__34510400",
@@ -7170,7 +7748,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/talya-hint-yagi-50-ml-p-20e9640",
       "category": "Bitkisel Bakım Yağı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__neutrogena-nasirlasmis-ayaklar-icin-ayak-kremi-50-ml__35507119",
@@ -7187,7 +7765,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/neutrogena-nasirlasmis-ayaklar-icin-ayak-kremi-50-ml-p-21dcbaf",
       "category": "Ayak Kremi",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__jif-kakaolu-yer-fistigi-ezmesi-425-g__07151680",
@@ -7204,7 +7782,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/jif-kakaolu-yer-fistigi-ezmesi-425-g-p-6d2040",
       "category": "Fıstık Ezmesi",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
       "id": "macrocenter__mr-delicious-sarimsakli-deniz-tuzu-180-g__06020027",
@@ -7221,7 +7799,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-sarimsakli-deniz-tuzu-180-g-p-5bdbbb",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__mr-delicious-limonlu-deniz-tuzu-165-g__06020025",
@@ -7238,7 +7816,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-limonlu-deniz-tuzu-165-g-p-5bdbb9",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__mango-ithal-kg__08080204",
@@ -7255,7 +7833,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mango-ithal-kg-p-7b4b4c",
       "category": "Diğer Kuru Meyveler",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__childgen-oyun-hamuru-sekillendirme-seti__36060676",
@@ -7272,7 +7850,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-oyun-hamuru-sekillendirme-seti-p-2263e04",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-glitter-sari-125-g__36060878",
@@ -7289,7 +7867,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-glitter-sari-125-g-p-2263ece",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-mor-125-g__36060872",
@@ -7306,7 +7884,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-mor-125-g-p-2263ec8",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__tabor-tiger-pink-white-clip-pelus__36080057",
@@ -7323,7 +7901,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/tabor-tiger-pinkwhite-clip-pelus-p-22689b9",
       "category": "Peluş",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__mr-delicious-mor-deniz-tuzu-195-g__06020031",
@@ -7340,7 +7918,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-mor-deniz-tuzu-195-g-p-5bdbbf",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__clover-squish-pelus-25-cm__36089811",
@@ -7357,7 +7935,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/clover-squish-pelus-25-cm-p-226afd3",
       "category": "Peluş",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-glitter-pembe-125-g__36060879",
@@ -7374,7 +7952,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-glitter-pembe-125-g-p-2263ecf",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-pembe-125-g__36060871",
@@ -7391,7 +7969,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-pembe-125-g-p-2263ec7",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__barbie-chelsea-tatilde-bebekleri__36102409",
@@ -7408,7 +7986,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/barbie-chelsea-tatilde-bebekleri-p-226e109",
       "category": "Oyuncak Bebek",
       "categoryGroup": "bebek",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__alvin-pastil-zencefil-tibbi-nane-vitamin-c-12-li-31-g__34511240",
@@ -7425,7 +8003,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/alvin-pastil-zencefil-tibbi-nane-vitamin-c-12li-31-g-p-20e9988",
       "category": "Takviye Edici Gıda",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__yumos-sprey-lotus-450-ml__31500298",
@@ -7442,7 +8020,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-sprey-lotus-450-ml-p-1e0a80a",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__yumos-jet-fresh-lilyum-giysi-spreyi-2x200-ml__31500170",
@@ -7459,24 +8037,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-jet-fresh-lilyum-giysi-spreyi-2x200-ml-p-1e0a78a",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
-    },
-    {
-      "id": "macrocenter__ty-pelus-15cm__36089691",
-      "brand": "macrocenter",
-      "title": "Ty Peluş 15Cm",
-      "discountPercent": 30,
-      "price": 464.07,
-      "originalPrice": 662.95,
-      "priceText": "464,07 TL (eski: 662,95 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/macrocenter/product/36089691/36089691-fe39c6-fe39c6-105x105.jpg",
-      "sourceUrl": "https://www.macrocenter.com.tr/ty-pelus-15cm-p-226af5b",
-      "category": "Peluş",
-      "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:49.869Z"
+      "scrapedAt": "2027-01-01T06:13:37.724Z"
     },
     {
       "id": "macrocenter__tulliana-organik-poliflorali-cicek-bali-450-g__07077985",
@@ -7493,7 +8054,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/tulliana-organik-poliflorali-cicek-bali-450-g-p-6c0061",
       "category": "Çiçek Balı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__teriyaki-soslu-izgara-tavuk-gogus-kg__56010143",
@@ -7510,7 +8071,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/teriyaki-soslu-izgara-tavuk-gogus-kg-p-356a59f",
       "category": "Meze",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__talya-tatli-badem-yagi-20-ml__34510383",
@@ -7527,7 +8088,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/talya-tatli-badem-yagi-20-ml-p-20e962f",
       "category": "Bitkisel Bakım Yağı",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__mr-delicious-zencefilli-fermente-aci-sos-260-g__16400047",
@@ -7544,7 +8105,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mrdelicious-zencefilli-fermente-aci-sos-260-g-p-fa3eaf",
       "category": "Acı Sos",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__milgo-taze-sade-surulebilir-peynir-180-g__10301593",
@@ -7561,7 +8122,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/milgo-taze-sade-surulebilir-peynir-180-g-p-9d3099",
       "category": "Krem Peynir",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__mayi-artisan-limonlu-sivi-tuz-150-ml__06023623",
@@ -7578,7 +8139,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/mayi-artisan-limonlu-sivi-tuz-150-ml-p-5be9c7",
       "category": "Tuz",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__lindt-tour-assorted-naps-blue-cesitli-cikolata-350-g__07031680",
@@ -7595,7 +8156,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/lindt-tour-assorted-naps-blue-cesitli-cikolata-350-g-p-6b4b80",
       "category": "İkramlık, Hediye Çikolata",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "macrocenter__lego-77245-aston-martin-aramco-f1-amr24-yaris-arabasi__36031029",
@@ -7612,7 +8173,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/lego-77245-aston-martin-aramco-f1-amr24-yaris-arabasi-p-225ca35",
       "category": "Yapı Oyuncakları",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__koopman-yuvarlak-cep-aynasi-6-cm-mion__35490329",
@@ -7629,7 +8190,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/koopman-yuvarlak-cep-aynasi-6-cm-mion-p-21d8a19",
       "category": "Makyaj Aynası",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__hotwheels-tekli-arabalar__36252238",
@@ -7646,7 +8207,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/hotwheels-tekli-arabalar-p-2292a4e",
       "category": "Taşıtlar",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__hot-wheels-film-arabalari-ozel-seri__36258460",
@@ -7663,7 +8224,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/hot-wheels-film-arabalari-ozel-seri-p-229429c",
       "category": "Taşıtlar",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__happy-roots-glutensiz-aycekirdekli-musli-dut-badem-160-g__05095428",
@@ -7680,7 +8241,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/happy-roots-glutensiz-aycekirdekli-musli-dut-badem-160-g-p-4dc004",
       "category": "Müsli",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-ecopack-kahverengi-125-g__36060875",
@@ -7697,7 +8258,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-ecopack-kahverengi-125-g-p-2263ecb",
       "category": "Oyun Hamuru",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__childgen-dogal-oyun-hamuru-3-lu-pembe-sari-turuncu__36060864",
@@ -7714,7 +8275,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/childgen-dogal-oyun-hamuru-3lu-pembe-sari-turuncu-p-2263ec0",
       "category": "Oyun Hamuru",
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__calvin-klein-in2u-erkek-parfumu-edt-150-ml__35100047",
@@ -7731,7 +8292,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/calvin-klein-in2u-erkek-parfumu-edt-150-ml-p-217958f",
       "category": "Erkek Parfüm",
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__airwick-decosphere-hava-tazeleyeci-greyfurt-ve-portakal-cicegi-75-ml__31501011",
@@ -7748,7 +8309,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/airwick-decosphere-hava-tazeleyeci-greyfurt-ve-portakal-cicegi-75-ml-p-1e0aad3",
       "category": "Oda Kokusu",
       "categoryGroup": "gida",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__yumos-sprey-lilyum-2-x-450-ml__31500172",
@@ -7765,7 +8326,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-sprey-lilyum-2-x-450-ml-p-1e0a78c",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__yumos-jet-fresh-lilyum-giysi-spreyi-200-ml__31315640",
@@ -7782,7 +8343,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-jet-fresh-lilyum-giysi-spreyi-200-ml-p-1ddd6b8",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.192Z"
     },
     {
       "id": "macrocenter__yumos-ev-vetekstil-spreyi-orkide-yikanmasi-zor-esyalar-icin-450-ml__31315642",
@@ -7799,7 +8360,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-ev-vetekstil-spreyi-orkide-yikanmasi-zor-esyalar-icin-450-ml-p-1ddd6ba",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.193Z"
     },
     {
       "id": "macrocenter__yumos-ev-ve-tekstil-spreyi-lilyum-yikanmasi-zor-esyalar-icin-450-ml__31315643",
@@ -7816,7 +8377,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-ev-ve-tekstil-spreyi-lilyum-yikanmasi-zor-esyalar-icin-450-ml-p-1ddd6bb",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.193Z"
     },
     {
       "id": "macrocenter__yumos-acik-hava-etkisi-sprey-mavi-gelincik-430-ml__31310297",
@@ -7833,7 +8394,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yumos-acik-hava-etkisi-sprey-mavi-gelincik-430-ml-p-1ddc1d9",
       "category": "Çamaşır Kokuları",
       "categoryGroup": "temizlik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.193Z"
     },
     {
       "id": "macrocenter__yedi-baharatli-antrikot-kg__56010486",
@@ -7850,7 +8411,7 @@
       "sourceUrl": "https://www.macrocenter.com.tr/yedi-baharatli-antrikot-kg-p-356a6f6",
       "category": "Meze",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.193Z"
     },
     {
       "id": "macrocenter__versace-red-jeans-kadin-parfumu-edt-75-ml__35098129",
@@ -7867,75 +8428,58 @@
       "sourceUrl": "https://www.macrocenter.com.tr/versace-red-jeans-kadin-parfumu-edt-75-ml-p-2178e11",
       "category": "Kadın Parfüm",
       "categoryGroup": "kiyafet",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "scrapedAt": "2027-01-01T06:13:38.193Z"
     },
     {
-      "id": "macrocenter__versace-eros-erkek-parfumu-edt-200-ml__35107839",
+      "id": "macrocenter__susamli-teriyaki-somon-kg__56010339",
       "brand": "macrocenter",
-      "title": "Versace Eros Erkek Parfümü EDT 200 ML",
-      "discountPercent": 30,
-      "price": 5499,
-      "originalPrice": 7840,
-      "priceText": "5499,00 TL (eski: 7840,00 TL)",
+      "title": "Susamlı Teriyaki Somon Kg",
+      "discountPercent": 25,
+      "price": 2681.25,
+      "originalPrice": 3575,
+      "priceText": "2681,25 TL (eski: 3575,00 TL)",
       "startDate": null,
       "endDate": null,
       "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/macrocenter/product/35107839/35107839-95465a-105x105.jpg",
-      "sourceUrl": "https://www.macrocenter.com.tr/versace-eros-erkek-parfumu-edt-200-ml-p-217b3ff",
-      "category": "Erkek Parfüm",
-      "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "imageUrl": "https://images.migrosone.com/macrocenter/product/56010339/56010339-f4a395-105x105.jpg",
+      "sourceUrl": "https://www.macrocenter.com.tr/susamli-teriyaki-somon-kg-p-356a663",
+      "category": "Meze",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:37.269Z"
     },
     {
-      "id": "macrocenter__versace-eros-erkek-parfumu-edt-100-ml__35107838",
+      "id": "macrocenter__knoppers-gofret-25-g__07018334",
       "brand": "macrocenter",
-      "title": "Versace Eros Erkek Parfümü EDT 100 ML",
-      "discountPercent": 22,
-      "price": 4499,
-      "originalPrice": 5800,
-      "priceText": "4499,00 TL (eski: 5800,00 TL)",
+      "title": "Knoppers Gofret 25 g",
+      "discountPercent": 50,
+      "price": 24.9,
+      "originalPrice": 49.95,
+      "priceText": "24,90 TL (eski: 49,95 TL)",
       "startDate": null,
       "endDate": null,
       "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/macrocenter/product/35107838/35107838-4b9fd8-105x105.jpg",
-      "sourceUrl": "https://www.macrocenter.com.tr/versace-eros-erkek-parfumu-edt-100-ml-p-217b3fe",
-      "category": "Erkek Parfüm",
-      "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "imageUrl": "https://images.migrosone.com/macrocenter/product/07018334/07018334-8ad318-105x105.jpg",
+      "sourceUrl": "https://www.macrocenter.com.tr/knoppers-gofret-25-g-p-6b175e",
+      "category": "Wafers",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
-      "id": "macrocenter__versace-dylan-blue-erkek-parfumu-edt-200-ml__35107837",
+      "id": "macrocenter__dulce-de-leche-bergamotlu-sut-karameli-230-g__07050730",
       "brand": "macrocenter",
-      "title": "Versace Dylan Blue Erkek Parfümü EDT 200 ML",
-      "discountPercent": 23,
-      "price": 5999,
-      "originalPrice": 7840,
-      "priceText": "5999,00 TL (eski: 7840,00 TL)",
+      "title": "Dulce De Leche Bergamotlu Süt Karameli 230 G",
+      "discountPercent": 29,
+      "price": 119.9,
+      "originalPrice": 169.9,
+      "priceText": "119,90 TL (eski: 169,90 TL)",
       "startDate": null,
       "endDate": null,
       "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/macrocenter/product/35107837/35107837-fce2e4-105x105.jpg",
-      "sourceUrl": "https://www.macrocenter.com.tr/versace-dylan-blue-erkek-parfumu-edt-200-ml-p-217b3fd",
-      "category": "Erkek Parfüm",
-      "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
-    },
-    {
-      "id": "macrocenter__versace-crystal-noir-kadin-parfumu-edp-90-ml__35070466",
-      "brand": "macrocenter",
-      "title": "Versace Crystal Noir Kadın Parfümü EDP 90 ML",
-      "discountPercent": 21,
-      "price": 5499,
-      "originalPrice": 7000,
-      "priceText": "5499,00 TL (eski: 7000,00 TL)",
-      "startDate": null,
-      "endDate": null,
-      "dateConfidence": "unknown",
-      "imageUrl": "https://images.migrosone.com/macrocenter/product/35070466/35070466-4700e8-105x105.jpg",
-      "sourceUrl": "https://www.macrocenter.com.tr/versace-crystal-noir-kadin-parfumu-edp-90-ml-p-2172202",
-      "category": "Kadın Parfüm",
-      "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:20:50.105Z"
+      "imageUrl": "https://images.migrosone.com/macrocenter/product/07050730/07050730_1-3eb541-105x105.jpg",
+      "sourceUrl": "https://www.macrocenter.com.tr/dulce-de-leche-bergamotlu-sut-karameli-230-g-p-6b95ea",
+      "category": "Reçel",
+      "categoryGroup": "gida",
+      "scrapedAt": "2027-01-01T06:13:37.464Z"
     },
     {
       "id": "addax__acoustic__gardenya-lotus-cizgili-triko-kazak-k10370-513536",
@@ -7952,7 +8496,7 @@
       "sourceUrl": "https://www.addax.com.tr/gardenya-lotus-cizgili-triko-kazak-k10370_513536",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:20.203Z"
+      "scrapedAt": "2027-01-01T06:14:01.496Z"
     },
     {
       "id": "addax__acoustic__sbordo-yakasi-fermuarli-triko-kazak-k3540-493029",
@@ -7969,7 +8513,7 @@
       "sourceUrl": "https://www.addax.com.tr/sbordo-yakasi-fermuarli-triko-kazak-k3540_493029",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:20.203Z"
+      "scrapedAt": "2027-01-01T06:14:01.497Z"
     },
     {
       "id": "addax__birlik__laci-kayik-yaka-sweatshirt-s10546-479510",
@@ -7986,7 +8530,7 @@
       "sourceUrl": "https://www.addax.com.tr/laci-kayik-yaka-sweatshirt-s10546_479510",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:08.203Z"
+      "scrapedAt": "2027-01-01T06:13:55.359Z"
     },
     {
       "id": "addax__acoustic__laci-kayik-yaka-triko-kazak-k3526-484503",
@@ -8003,7 +8547,7 @@
       "sourceUrl": "https://www.addax.com.tr/laci-kayik-yaka-triko-kazak-k3526_484503",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:08.203Z"
+      "scrapedAt": "2027-01-01T06:13:55.359Z"
     },
     {
       "id": "addax__ulupinar__laci-beli-korseli-crop-sweatshirt-s11289-505814",
@@ -8020,7 +8564,7 @@
       "sourceUrl": "https://www.addax.com.tr/laci-beli-korseli-crop-sweatshirt-s11289_505814",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:08.204Z"
+      "scrapedAt": "2027-01-01T06:13:55.359Z"
     },
     {
       "id": "addax__snow__laci-uzun-kollu-modal-bluz-b4419-478039",
@@ -8037,7 +8581,7 @@
       "sourceUrl": "https://www.addax.com.tr/laci-uzun-kollu-modal-bluz-b4419_478039",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:08.204Z"
+      "scrapedAt": "2027-01-01T06:13:55.359Z"
     },
     {
       "id": "addax__acoustic__siyah-kayik-yaka-triko-kazak-k3526-486479",
@@ -8054,7 +8598,7 @@
       "sourceUrl": "https://www.addax.com.tr/siyah-kayik-yaka-triko-kazak-k3526_486479",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:15.314Z"
+      "scrapedAt": "2027-01-01T06:13:59.101Z"
     },
     {
       "id": "addax__kuzu__siyah-kolsuz-sifon-bluz-b01936-514035",
@@ -8071,7 +8615,7 @@
       "sourceUrl": "https://www.addax.com.tr/siyah-kolsuz-sifon-bluz-b01936_514035",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:15.314Z"
+      "scrapedAt": "2027-01-01T06:13:59.101Z"
     },
     {
       "id": "addax__kuzu__siyah-tasli-kadife-mini-elbise-e02982-513648",
@@ -8088,7 +8632,7 @@
       "sourceUrl": "https://www.addax.com.tr/siyah-tasli-kadife-mini-elbise-e02982_513648",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:15.314Z"
+      "scrapedAt": "2027-01-01T06:13:59.101Z"
     },
     {
       "id": "addax__kuzu__siyah-firfirli-mini-etek-e01937-514032",
@@ -8105,7 +8649,7 @@
       "sourceUrl": "https://www.addax.com.tr/siyah-firfirli-mini-etek-e01937_514032",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:15.314Z"
+      "scrapedAt": "2027-01-01T06:13:59.101Z"
     },
     {
       "id": "addax__acoustic__bej-kahve-kayik-yaka-cizgili-triko-kazak-k3494-481732",
@@ -8122,7 +8666,7 @@
       "sourceUrl": "https://www.addax.com.tr/bej-kahve-kayik-yaka-cizgili-triko-kazak-k3494_481732",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:20.203Z"
+      "scrapedAt": "2027-01-01T06:14:01.496Z"
     },
     {
       "id": "addax__rene-tekstil__aci-kahve-kruvaze-yaka-uzun-kol-bluz-b1185-513572",
@@ -8139,7 +8683,7 @@
       "sourceUrl": "https://www.addax.com.tr/aci-kahve-kruvaze-yaka-uzun-kol-bluz-b1185_513572",
       "category": null,
       "categoryGroup": "ev-yasam",
-      "scrapedAt": "2026-12-31T23:21:20.203Z"
+      "scrapedAt": "2027-01-01T06:14:01.496Z"
     },
     {
       "id": "addax__acoustic__antrasit-bisiklet-yaka-triko-kazak-k3497-498557",
@@ -8156,7 +8700,7 @@
       "sourceUrl": "https://www.addax.com.tr/antrasit-bisiklet-yaka-triko-kazak-k3497_498557",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:24.005Z"
+      "scrapedAt": "2027-01-01T06:14:03.794Z"
     },
     {
       "id": "addax__ulupinar__aantrasit-kapusonlu-sardonlu-sweatshirt-s06041-513728",
@@ -8173,7 +8717,7 @@
       "sourceUrl": "https://www.addax.com.tr/aantrasit-kapusonlu-sardonlu-sweatshirt-s06041_513728",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:24.005Z"
+      "scrapedAt": "2027-01-01T06:14:03.795Z"
     },
     {
       "id": "addax__acoustic__antrasit-bej-desenli-triko-kazak-k3541-488255",
@@ -8190,7 +8734,7 @@
       "sourceUrl": "https://www.addax.com.tr/antrasit-bej-desenli-triko-kazak-k3541_488255",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:24.005Z"
+      "scrapedAt": "2027-01-01T06:14:03.795Z"
     },
     {
       "id": "addax__oztekstil__antrasit-yuksek-bel-pantolon-pn8443-514584",
@@ -8207,7 +8751,7 @@
       "sourceUrl": "https://www.addax.com.tr/antrasit-yuksek-bel-pantolon-pn8443_514584",
       "category": null,
       "categoryGroup": "ev-yasam",
-      "scrapedAt": "2026-12-31T23:21:26.312Z"
+      "scrapedAt": "2027-01-01T06:14:05.998Z"
     },
     {
       "id": "addax__lsk__laci-baskili-sweatshirt-s9086-513684",
@@ -8224,7 +8768,7 @@
       "sourceUrl": "https://www.addax.com.tr/laci-baskili-sweatshirt-s9086_513684",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:26.312Z"
+      "scrapedAt": "2027-01-01T06:14:05.998Z"
     },
     {
       "id": "addax__ulupinar__siyah-kayik-yaka-buzgulu-bluz-b06105-514292",
@@ -8241,7 +8785,7 @@
       "sourceUrl": "https://www.addax.com.tr/siyah-kayik-yaka-buzgulu-bluz-b06105_514292",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:28.677Z"
+      "scrapedAt": "2027-01-01T06:14:08.451Z"
     },
     {
       "id": "addax__ulupinar__kahve-kayik-yaka-buzgulu-bluz-b06105-514300",
@@ -8258,7 +8802,7 @@
       "sourceUrl": "https://www.addax.com.tr/kahve-kayik-yaka-buzgulu-bluz-b06105_514300",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:28.677Z"
+      "scrapedAt": "2027-01-01T06:14:08.451Z"
     },
     {
       "id": "addax__ulupinar__gardenya-kayik-yaka-buzgulu-bluz-b06105-514312",
@@ -8275,7 +8819,7 @@
       "sourceUrl": "https://www.addax.com.tr/gardenya-kayik-yaka-buzgulu-bluz-b06105_514312",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:28.677Z"
+      "scrapedAt": "2027-01-01T06:14:08.451Z"
     },
     {
       "id": "addax__busem__ekru-balon-kollu-buzgulu-bluz-p19479-509503",
@@ -8292,7 +8836,7 @@
       "sourceUrl": "https://www.addax.com.tr/ekru-balon-kollu-buzgulu-bluz-p19479_509503",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:33.375Z"
+      "scrapedAt": "2027-01-01T06:14:10.725Z"
     },
     {
       "id": "addax__busem__bebe-mavi-balon-kollu-buzgulu-bluz-p19479-509506",
@@ -8309,7 +8853,7 @@
       "sourceUrl": "https://www.addax.com.tr/bebe-mavi-balon-kollu-buzgulu-bluz-p19479_509506",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:33.375Z"
+      "scrapedAt": "2027-01-01T06:14:10.726Z"
     },
     {
       "id": "addax__birlik__bkirmizi-kayik-yaka-sweatshirt-s10546-479519",
@@ -8326,7 +8870,7 @@
       "sourceUrl": "https://www.addax.com.tr/bkirmizi-kayik-yaka-sweatshirt-s10546_479519",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:36.171Z"
+      "scrapedAt": "2027-01-01T06:14:13.002Z"
     },
     {
       "id": "addax__acoustic__antrasit-yumusak-dokulu-fermuarli-hirka-h3563-511401",
@@ -8343,7 +8887,7 @@
       "sourceUrl": "https://www.addax.com.tr/antrasit-yumusak-dokulu-fermuarli-hirka-h3563_511401",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:24.005Z"
+      "scrapedAt": "2027-01-01T06:14:03.795Z"
     },
     {
       "id": "addax__birlik__laci-yildiz-baskili-sweatshirt-s10774-514017",
@@ -8360,7 +8904,7 @@
       "sourceUrl": "https://www.addax.com.tr/laci-yildiz-baskili-sweatshirt-s10774_514017",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:26.312Z"
+      "scrapedAt": "2027-01-01T06:14:05.998Z"
     },
     {
       "id": "addax__gokhan__siyah-suet-mini-elbise-e12541-514320",
@@ -8377,7 +8921,7 @@
       "sourceUrl": "https://www.addax.com.tr/siyah-suet-mini-elbise-e12541_514320",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:26.312Z"
+      "scrapedAt": "2027-01-01T06:14:05.998Z"
     },
     {
       "id": "addax__ulupinar__mor-uzun-kollu-t-shirt-b07035-512672",
@@ -8394,7 +8938,7 @@
       "sourceUrl": "https://www.addax.com.tr/mor-uzun-kollu-t-shirt-b07035_512672",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:28.677Z"
+      "scrapedAt": "2027-01-01T06:14:08.451Z"
     },
     {
       "id": "addax__busem__bebe-mavi-gipe-detayli-kisa-kollu-gomlek-g19666-506115",
@@ -8411,7 +8955,7 @@
       "sourceUrl": "https://www.addax.com.tr/bebe-mavi-gipe-detayli-kisa-kollu-gomlek-g19666_506115",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:33.375Z"
+      "scrapedAt": "2027-01-01T06:14:10.726Z"
     },
     {
       "id": "addax__dadya-parfum__no4-parfum-prf104-505894",
@@ -8428,7 +8972,7 @@
       "sourceUrl": "https://www.addax.com.tr/no4-parfum-prf104_505894",
       "category": null,
       "categoryGroup": "kozmetik",
-      "scrapedAt": "2026-12-31T23:21:33.376Z"
+      "scrapedAt": "2027-01-01T06:14:10.726Z"
     },
     {
       "id": "addax__birlik__kar-melanj-kayik-yaka-sweatshirt-s10546-479513",
@@ -8445,7 +8989,7 @@
       "sourceUrl": "https://www.addax.com.tr/kar-melanj-kayik-yaka-sweatshirt-s10546_479513",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:36.171Z"
+      "scrapedAt": "2027-01-01T06:14:13.002Z"
     },
     {
       "id": "addax__tamay__zkahve-kayik-yaka-basic-t-shirt-p1822-476557",
@@ -8462,7 +9006,7 @@
       "sourceUrl": "https://www.addax.com.tr/zkahve-kayik-yaka-basic-t-shirt-p1822_476557",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:36.171Z"
+      "scrapedAt": "2027-01-01T06:14:13.002Z"
     },
     {
       "id": "addax__tamay__sbordo-kayik-yaka-sardonlu-sweatshirt-s1826-476680",
@@ -8479,7 +9023,7 @@
       "sourceUrl": "https://www.addax.com.tr/sbordo-kayik-yaka-sardonlu-sweatshirt-s1826_476680",
       "category": null,
       "categoryGroup": "diger",
-      "scrapedAt": "2026-12-31T23:21:36.171Z"
+      "scrapedAt": "2027-01-01T06:14:13.002Z"
     }
   ],
   "scrapeRuns": [
@@ -59653,6 +60197,105 @@
       "brand": "addax",
       "startedAt": "2026-12-31T23:21:01.931Z",
       "finishedAt": "2026-12-31T23:21:36.209Z",
+      "status": "ok",
+      "itemCount": 32,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784006155-wk8n51",
+      "brand": "migros",
+      "startedAt": "2027-01-01T06:13:26.155Z",
+      "finishedAt": "2027-01-01T06:13:28.243Z",
+      "status": "ok",
+      "itemCount": 116,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784008263-c6bgdh",
+      "brand": "carrefoursa",
+      "startedAt": "2027-01-01T06:13:28.263Z",
+      "finishedAt": "2027-01-01T06:13:28.364Z",
+      "status": "error",
+      "itemCount": null,
+      "errorMessage": "CarrefourSA HTTP 403"
+    },
+    {
+      "id": "1798784008382-912pk6",
+      "brand": "a101",
+      "startedAt": "2027-01-01T06:13:28.382Z",
+      "finishedAt": "2027-01-01T06:13:28.535Z",
+      "status": "error",
+      "itemCount": null,
+      "errorMessage": "A101 HTTP 403 (aldin-aldin, sayfa 1)"
+    },
+    {
+      "id": "1798784008552-cel08t",
+      "brand": "bim",
+      "startedAt": "2027-01-01T06:13:28.552Z",
+      "finishedAt": "2027-01-01T06:13:29.513Z",
+      "status": "ok",
+      "itemCount": 106,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784009531-povuo0",
+      "brand": "sok",
+      "startedAt": "2027-01-01T06:13:29.531Z",
+      "finishedAt": "2027-01-01T06:13:33.206Z",
+      "status": "ok",
+      "itemCount": 66,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784013375-l0aqlk",
+      "brand": "watsons",
+      "startedAt": "2027-01-01T06:13:33.375Z",
+      "finishedAt": "2027-01-01T06:13:33.393Z",
+      "status": "error",
+      "itemCount": null,
+      "errorMessage": "[Watsons] scraper henüz uygulanmadı. Akamai bot koruması curl/node-fetch'i 403 ile engelliyor; gerçek ilerleme için Playwright/Puppeteer (headless Chromium) gerekiyor."
+    },
+    {
+      "id": "1798784013408-5jjthq",
+      "brand": "gratis",
+      "startedAt": "2027-01-01T06:13:33.408Z",
+      "finishedAt": "2027-01-01T06:13:35.790Z",
+      "status": "ok",
+      "itemCount": 0,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784015823-y4f6vb",
+      "brand": "macrocenter",
+      "startedAt": "2027-01-01T06:13:35.823Z",
+      "finishedAt": "2027-01-01T06:13:38.219Z",
+      "status": "ok",
+      "itemCount": 120,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784018347-nyopwv",
+      "brand": "vatanbilgisayar",
+      "startedAt": "2027-01-01T06:13:38.347Z",
+      "finishedAt": "2027-01-01T06:13:38.440Z",
+      "status": "error",
+      "itemCount": null,
+      "errorMessage": "Vatan Bilgisayar HTTP 403"
+    },
+    {
+      "id": "1798784018457-v5n2u6",
+      "brand": "lcw",
+      "startedAt": "2027-01-01T06:13:38.458Z",
+      "finishedAt": "2027-01-01T06:13:50.776Z",
+      "status": "ok",
+      "itemCount": 0,
+      "errorMessage": null
+    },
+    {
+      "id": "1798784030792-3bs9ro",
+      "brand": "addax",
+      "startedAt": "2027-01-01T06:13:50.792Z",
+      "finishedAt": "2027-01-01T06:14:13.040Z",
       "status": "ok",
       "itemCount": 32,
       "errorMessage": null
